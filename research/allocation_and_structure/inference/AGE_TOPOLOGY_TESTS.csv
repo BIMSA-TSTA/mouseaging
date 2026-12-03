@@ -1,0 +1,4 @@
+﻿pair,metric,alternative,observed_exact,exceedances,allocations,p,Holm3
+C08_EA_OA,AS,EA>OA,8/15,1,199,0.01,0.03
+C12_MA_OA,AZ,OA>MA,11,11,199,0.06,0.12
+C12_MA_OA,AB,OA>MA,11,11,199,0.06,0.12

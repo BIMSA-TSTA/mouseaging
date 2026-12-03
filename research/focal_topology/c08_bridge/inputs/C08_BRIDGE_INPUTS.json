@@ -1,0 +1,679 @@
+{
+  "status": "passed",
+  "case": "C08 / 16 weeks / original signal / F2",
+  "input_sha256": {
+    "research/archived_tolerance_inputs/TOLERANCE_FITS.json": "f46ed7d12bbe0b866a2f38c4a4ce48d1b910ff21945325f126edff2d1d7cf734",
+    "research/archived_tolerance_inputs/ensemble/PRUNED_FOCAL_EVENTS.json": "d97b6f1a4317a837049edac906b322cac808b6fdff88ace407ccf8c725d8c530",
+    "research/archived_tolerance_inputs/ensemble/PRUNED_FOCAL_JOINT_REGIONS.json": "8a9fa707013e0d0b5e41d263f4b9679765cab01df375213a8d0c810177c63251",
+    "research/archived_tolerance_inputs/ensemble/PRUNED_C08_TRANSPORT.json": "b1905b4b6617d1365fcf875a91a29982f983031e082ab42b41723678b824582e",
+    "research/source_ensemble/PANEL_FITS.json": "1292780a94703216c89ae98e11181f37a43ec66674b45b31819a7e12d38a64a3",
+    "research/archived_barcodes/BARCODES.json": "be0837c829fcbdf7fb06d1561b033cb2c596f49ac23ae2892305156d75e11900",
+    "research/archived_c08_figures/c08/FIGURE_PROVENANCE.json": "424ab372684c0097fdedb6a84649b2e3e8907eee64c713c2d054e229735620b1",
+    "research/archived_idopnetwork_fits/original_idop/ODE_EDGE_EFFECTS.csv": "c4b862a810b11de51eae7a4103d1e65761d7767178384f1d514b66d7bf0af593",
+    "research/archived_idopnetwork_fits/baseline/FULL_COHORT_SUMMARY.csv": "dd7256e4ca823e79fc12d3011cd4a56e2483f1071e8cbe81a1aa30cb166c6f27",
+    "research/archived_idopnetwork_fits/baseline/FULL_COHORT_GRAPHS.json": "5aa3622dc84798375adaeb9f5f0da739cb6c470850995762ab207ec446123029",
+    "research/archived_idopnetwork_fits/baseline/ACCEPTANCE.json": "7a3948a8b185950701676d81e4f1159c246547d594326ebd1484e9b55311cd66",
+    "research/archived_idopnetwork_fits/baseline/INDEPENDENT_EXPORT_ACCEPTANCE.json": "6dec4c28ae72fe9379a4737cae3a7e90f1a3b320476ec9ec61c52bf9628d4bce",
+    "research/archived_idopnetwork_fits/baseline/SUPERSEDED_ZH.md": "78c26bff287ef3413ff62d5cbd4d935a869d02ac091e4ba3e1a5111da33d5f85",
+    "research/archived_figure_rendering/drawing.py": "d576fe19d9a084c3f7b50553bcb0fc4e0bae00152e3002d9c370011997384a0d",
+    "research/application_return/inputs/BASES_AND_MAPS.jsonl": "2520ea1f456a8d3168663aabef2496a3e4c17862ec1ed7c6b36edc1a78c20ae3"
+  },
+  "current_source_masks_match_legacy_certificate_15_of_15": true,
+  "source_masks": {
+    "EA_F2": "0x4804020000002080d0402",
+    "EA_F3": "0x80c0400",
+    "EA_F4": "0x4000000000080d0402",
+    "EA_F5": "0x4000000000080d0402",
+    "EA_F6": "0x1000440000000a080c0404",
+    "EA_F7": "0x4004400000002080d0406",
+    "EA_F8": "0x4004400010006880d0406",
+    "EA_M1": "0x4001000002080d0402",
+    "EA_M2": "0x4000000000080d0406",
+    "EA_M3": "0x4000000000080d0406",
+    "EA_M4": "0x8040402",
+    "EA_M5": "0x80c0402",
+    "EA_M6": "0x400400000000208080402",
+    "EA_M7": "0x400400000000200080402",
+    "EA_M8": "0x4000000002080d0400"
+  },
+  "reference_event": {
+    "module": "C08",
+    "treatment": "original",
+    "age": "EA",
+    "t": "7/15",
+    "stop": "2/3",
+    "G": "0x4000000002080d0402",
+    "H0": 5,
+    "H1": 1,
+    "AS": 1,
+    "AQ": 0,
+    "region_image_ranks": {
+      "CT": 0,
+      "OB": 0,
+      "HC": 0,
+      "HT": 0,
+      "BG": 1,
+      "TL": 1,
+      "MB": 1,
+      "PO": 0,
+      "MD": 0,
+      "CB": 1
+    },
+    "source_order": {
+      "rank_by_order": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "dimension_increments": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "target": "0x400000000208010402",
+          "minimum_sources": 1,
+          "span_order": 1,
+          "minimum_cardinality_coalitions": 5,
+          "witness_indices": [
+            0
+          ]
+        }
+      ],
+      "queries": 15
+    }
+  },
+  "terminal_event": {
+    "module": "C08",
+    "treatment": "original",
+    "age": "EA",
+    "t": "14/15",
+    "stop": "1",
+    "G": "0x1480442101000e880d0406",
+    "H0": 2,
+    "H1": 2,
+    "AS": 1,
+    "AQ": 1,
+    "region_image_ranks": {
+      "CT": 1,
+      "OB": 1,
+      "HC": 0,
+      "HT": 1,
+      "BG": 2,
+      "TL": 2,
+      "MB": 1,
+      "PO": 2,
+      "MD": 1,
+      "CB": 2
+    },
+    "source_order": {
+      "rank_by_order": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "dimension_increments": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": [
+        {
+          "target": "0x400010406",
+          "minimum_sources": 1,
+          "span_order": 1,
+          "minimum_cardinality_coalitions": 5,
+          "witness_indices": [
+            0
+          ]
+        },
+        {
+          "target": "0x2100000000010400",
+          "minimum_sources": 2,
+          "span_order": 2,
+          "minimum_cardinality_coalitions": 1,
+          "witness_indices": [
+            0,
+            7
+          ]
+        },
+        {
+          "target": "0x2100000400000006",
+          "minimum_sources": 2,
+          "span_order": 2,
+          "minimum_cardinality_coalitions": 1,
+          "witness_indices": [
+            0,
+            7
+          ]
+        }
+      ],
+      "queries": 120
+    }
+  },
+  "reference_at_half_uses_same_graph_as_7_over_15": true,
+  "current_half_snapshot_matches": true,
+  "saved_transport_reused": {
+    "status": "passed",
+    "field": "F2",
+    "first_live_t": "7/15",
+    "fixed_earliest_cycle": "0x400000000208010402",
+    "nonzero_at_every_subsequent_event": true,
+    "maps": [
+      {
+        "from_t": "7/15",
+        "to_t": "2/3",
+        "source_dimension": 1,
+        "target_dimension": 1,
+        "image_rank": 1,
+        "earliest_class_survives": true,
+        "target_class": "0x400000000200010406"
+      },
+      {
+        "from_t": "2/3",
+        "to_t": "4/5",
+        "source_dimension": 1,
+        "target_dimension": 1,
+        "image_rank": 1,
+        "earliest_class_survives": true,
+        "target_class": "0x400000000200010406"
+      },
+      {
+        "from_t": "4/5",
+        "to_t": "14/15",
+        "source_dimension": 1,
+        "target_dimension": 2,
+        "image_rank": 1,
+        "earliest_class_survives": true,
+        "target_class": "0x400010406"
+      },
+      {
+        "from_t": "14/15",
+        "to_t": "1",
+        "source_dimension": 2,
+        "target_dimension": 2,
+        "image_rank": 2,
+        "earliest_class_survives": true,
+        "target_class": "0x400010406"
+      }
+    ],
+    "scope": "Actual inclusion maps in one age and original numerical-certified signal; no equality inferred from Betti dimensions, no matching across ages."
+  },
+  "fresh_transport_checks": [
+    "reference and terminal are nested current-count graphs",
+    "fixed earliest cycle is closed and nonboundary at both endpoints",
+    "published reference drawing differs from fixed cycle by a reference boundary",
+    "saved terminal target differs from fixed cycle by a full terminal boundary"
+  ],
+  "reference_drawn_representative": "0x400000000208010402",
+  "terminal_saved_class_target": "0x400010406",
+  "reference_boundary_basis": [
+    "0x40002",
+    "0x80400"
+  ],
+  "terminal_boundary_basis": [
+    "0x40002",
+    "0x8000004",
+    "0x80400",
+    "0x1000080000000",
+    "0x40000000200000000",
+    "0x440000000400000000",
+    "0x80400000000000000000",
+    "0x1000000000000800000000",
+    "0x1400000000000400010000"
+  ],
+  "boundary_spaces_reused_from_saved_exact_graph": {
+    "0x4000000002080d0402": true,
+    "0x1480442101000e880d0406": false
+  },
+  "joint_class_record": {
+    "treatment": "original",
+    "t": "14/15",
+    "stop": "1",
+    "target": "0x400010406",
+    "continues_first_line": true,
+    "global_minimum_sources": 1,
+    "regional_joint_minima": [
+      {
+        "regions": [
+          "CT",
+          "OB",
+          "HC",
+          "HT",
+          "MD"
+        ],
+        "joint_minimum_sources": 1,
+        "minimum_cardinality_coalitions": 1,
+        "source_witness": [
+          "EA_F8"
+        ],
+        "all_minimum_cardinality_coalitions": [
+          [
+            "EA_F8"
+          ]
+        ]
+      },
+      {
+        "regions": [
+          "CT",
+          "OB",
+          "HC",
+          "HT",
+          "CB"
+        ],
+        "joint_minimum_sources": 2,
+        "minimum_cardinality_coalitions": 5,
+        "source_witness": [
+          "EA_F2",
+          "EA_F6"
+        ],
+        "all_minimum_cardinality_coalitions": [
+          [
+            "EA_F2",
+            "EA_F6"
+          ],
+          [
+            "EA_F6",
+            "EA_F7"
+          ],
+          [
+            "EA_F6",
+            "EA_F8"
+          ],
+          [
+            "EA_F6",
+            "EA_M6"
+          ],
+          [
+            "EA_F6",
+            "EA_M7"
+          ]
+        ]
+      }
+    ]
+  },
+  "class_explanation": {
+    "module": "C08",
+    "treatment": "original",
+    "age": "EA",
+    "t": "14/15",
+    "stop": "1",
+    "target": "0x400010406",
+    "continues_first_line": true,
+    "necessary_regions": [
+      "CT",
+      "OB",
+      "HC",
+      "HT"
+    ],
+    "minimal_region_sets": [
+      [
+        "CT",
+        "OB",
+        "HC",
+        "HT",
+        "MD"
+      ],
+      [
+        "CT",
+        "OB",
+        "HC",
+        "HT",
+        "CB"
+      ]
+    ],
+    "minimum_sources": 1,
+    "span_order": 1,
+    "minimum_cardinality_coalitions": 5,
+    "minimum_source_witness": [
+      "EA_F2"
+    ],
+    "individual_supporters": [
+      "EA_F2",
+      "EA_F7",
+      "EA_F8",
+      "EA_M1",
+      "EA_M8"
+    ]
+  },
+  "regional_source_checks": [
+    {
+      "regions": [
+        "CT",
+        "OB",
+        "HC",
+        "HT",
+        "MD"
+      ],
+      "joint_minimum_sources": 1,
+      "minimum_cardinality_coalitions": 1,
+      "source_witness": [
+        "EA_F8"
+      ],
+      "all_minimum_cardinality_coalitions": [
+        [
+          "EA_F8"
+        ]
+      ],
+      "verified_minimum_coalitions": [
+        [
+          "EA_F8"
+        ]
+      ],
+      "no_lower_cardinality_coalition": true,
+      "each_one_region_deletion_infeasible": true,
+      "display_sources": [
+        "EA_F8"
+      ],
+      "display_source_restricted_graph": "0x4080d0406",
+      "display_representative": "0x400010406",
+      "display_edges": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "CT",
+          "HT"
+        ],
+        [
+          "HT",
+          "MD"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ]
+      ],
+      "full_ambient_boundary_difference_to_saved_target": "0x0",
+      "ambient_boundary_basis_coefficient_mask": "0x0"
+    },
+    {
+      "regions": [
+        "CT",
+        "OB",
+        "HC",
+        "HT",
+        "CB"
+      ],
+      "joint_minimum_sources": 2,
+      "minimum_cardinality_coalitions": 5,
+      "source_witness": [
+        "EA_F2",
+        "EA_F6"
+      ],
+      "all_minimum_cardinality_coalitions": [
+        [
+          "EA_F2",
+          "EA_F6"
+        ],
+        [
+          "EA_F6",
+          "EA_F7"
+        ],
+        [
+          "EA_F6",
+          "EA_F8"
+        ],
+        [
+          "EA_F6",
+          "EA_M6"
+        ],
+        [
+          "EA_F6",
+          "EA_M7"
+        ]
+      ],
+      "verified_minimum_coalitions": [
+        [
+          "EA_F2",
+          "EA_F6"
+        ],
+        [
+          "EA_F6",
+          "EA_F7"
+        ],
+        [
+          "EA_F6",
+          "EA_F8"
+        ],
+        [
+          "EA_F6",
+          "EA_M6"
+        ],
+        [
+          "EA_F6",
+          "EA_M7"
+        ]
+      ],
+      "no_lower_cardinality_coalition": true,
+      "each_one_region_deletion_infeasible": true,
+      "display_sources": [
+        "EA_F2",
+        "EA_F6"
+      ],
+      "display_source_restricted_graph": "0x14000000000008080c0406",
+      "display_representative": "0x400000000000800000406",
+      "display_edges": [
+        [
+          "CB",
+          "OB"
+        ],
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "CT",
+          "HT"
+        ],
+        [
+          "HT",
+          "CB"
+        ],
+        [
+          "OB",
+          "HC"
+        ]
+      ],
+      "full_ambient_boundary_difference_to_saved_target": "0x400000000000c00010000",
+      "ambient_boundary_basis_coefficient_mask": "0x180"
+    }
+  ],
+  "excluded_case": "a+b=0x2100000400000006 is not the 50-percent continuation; its three-source obstruction is not used",
+  "estimator_bridge": [
+    {
+      "age": "AD",
+      "weeks": 3,
+      "modules": 14,
+      "animals": 16,
+      "native_full_cohort_edges": 171,
+      "selector_full_cohort_edges": 33,
+      "loo_sum_module_mean_edges_exact": "561/16",
+      "loo_sum_module_mean_edges": 35.0625,
+      "loo_sum_module_mean_edges_2dp": "35.06",
+      "loo_fits": 224
+    },
+    {
+      "age": "EA",
+      "weeks": 16,
+      "modules": 14,
+      "animals": 15,
+      "native_full_cohort_edges": 220,
+      "selector_full_cohort_edges": 100,
+      "loo_sum_module_mean_edges_exact": "1523/15",
+      "loo_sum_module_mean_edges": 101.53333333333333,
+      "loo_sum_module_mean_edges_2dp": "101.53",
+      "loo_fits": 210
+    },
+    {
+      "age": "MA",
+      "weeks": 59,
+      "modules": 14,
+      "animals": 15,
+      "native_full_cohort_edges": 179,
+      "selector_full_cohort_edges": 27,
+      "loo_sum_module_mean_edges_exact": "219/5",
+      "loo_sum_module_mean_edges": 43.8,
+      "loo_sum_module_mean_edges_2dp": "43.80",
+      "loo_fits": 210
+    },
+    {
+      "age": "OA",
+      "weeks": 92,
+      "modules": 14,
+      "animals": 15,
+      "native_full_cohort_edges": 223,
+      "selector_full_cohort_edges": 68,
+      "loo_sum_module_mean_edges_exact": "437/5",
+      "loo_sum_module_mean_edges": 87.4,
+      "loo_sum_module_mean_edges_2dp": "87.40",
+      "loo_fits": 210
+    }
+  ],
+  "selector_eight_binding_checks": [
+    {
+      "path": "research/source_ensemble/FOUR_AGE_DATA.rds",
+      "expected": "b971ea0c24f951adde6d38d198cb411f8d1cfc24837b7a443cf84483303f9c48",
+      "observed": "b971ea0c24f951adde6d38d198cb411f8d1cfc24837b7a443cf84483303f9c48",
+      "matched": true
+    },
+    {
+      "path": "research/source_ensemble/FOUR_AGE_MATRICES.rds",
+      "expected": "2e916202a853121a2e1d3ca5b35de230c238f5d8085dec2a2ebfeb72dc88da28",
+      "observed": "2e916202a853121a2e1d3ca5b35de230c238f5d8085dec2a2ebfeb72dc88da28",
+      "matched": true
+    },
+    {
+      "path": "research/animal_assessment/inputs/configuration.R",
+      "expected": "e5233dce39ca7e3802000417b03bbb751a7668f5cc1ea7d17a05687529e5b63a",
+      "observed": "e5233dce39ca7e3802000417b03bbb751a7668f5cc1ea7d17a05687529e5b63a",
+      "matched": true
+    },
+    {
+      "path": "research/animal_assessment/selector/utils.R",
+      "expected": "5609d6dd379534596fb30707e2091ab47f46682e10ffca761ebe1214e11f951e",
+      "observed": "5609d6dd379534596fb30707e2091ab47f46682e10ffca761ebe1214e11f951e",
+      "matched": true
+    },
+    {
+      "path": "research/animal_assessment/selector/resampling.R",
+      "expected": "7b0d6a222fdcb279a8d07f81d6cf54b2d3da2b32891337551c6daa2a1dae14d2",
+      "observed": "7b0d6a222fdcb279a8d07f81d6cf54b2d3da2b32891337551c6daa2a1dae14d2",
+      "matched": true
+    },
+    {
+      "path": "research/animal_assessment/selector/idop_adapter.R",
+      "expected": "768edfd331b919bb66337345925f5882927e7ce2f1a51dd546e3932e06062c9e",
+      "observed": "768edfd331b919bb66337345925f5882927e7ce2f1a51dd546e3932e06062c9e",
+      "matched": true
+    },
+    {
+      "path": "research/animal_assessment/selector/cv_repaired.R",
+      "expected": "1cd4d9db3e379035acbd7cd5806a75881f3ddd58ce6a6426aa8d4abdcbe96b0f",
+      "observed": "1cd4d9db3e379035acbd7cd5806a75881f3ddd58ce6a6426aa8d4abdcbe96b0f",
+      "matched": true
+    },
+    {
+      "path": "research/animal_assessment/selector/base_selector.R",
+      "expected": "1211c1aaa6964577143cf5731fa8dd0dd50a8539de3aa1f37fe679beef021353",
+      "observed": "1211c1aaa6964577143cf5731fa8dd0dd50a8539de3aa1f37fe679beef021353",
+      "matched": true
+    }
+  ],
+  "saved_baseline_status": "本目录是早先错误替代的 adaptive-Lasso 选择系数图，非原生 qdODE 网络。不属于当前 Main，不作为 Fig.4 或原参考图3复现。正确原生结果在 ../original_idop/。\n",
+  "scope": "No refits; no new census or large-certificate rerun; exact checks limited to two endpoint graphs, two saved minimal regional options, their singleton/pair source qualification, and row-level count extraction.",
+  "additional_CB_maximal_coalition_checks": {
+    "all_sources_except_F6": {
+      "ids": [
+        "EA_F2",
+        "EA_F3",
+        "EA_F4",
+        "EA_F5",
+        "EA_F7",
+        "EA_F8",
+        "EA_M1",
+        "EA_M2",
+        "EA_M3",
+        "EA_M4",
+        "EA_M5",
+        "EA_M6",
+        "EA_M7",
+        "EA_M8"
+      ],
+      "feasible": false
+    },
+    "all_sources_except_five_pair_partners": {
+      "ids": [
+        "EA_F3",
+        "EA_F4",
+        "EA_F5",
+        "EA_F6",
+        "EA_M1",
+        "EA_M2",
+        "EA_M3",
+        "EA_M4",
+        "EA_M5",
+        "EA_M8"
+      ],
+      "feasible": false
+    },
+    "status": "passed",
+    "deduction": "Every feasible CB coalition must contain F6 and at least one of the five partners; each such pair is already feasible. Hence the five pairs are also exactly all inclusion-minimal coalitions. This conclusion uses two extra maximal-coalition membership tests and monotonicity, not the minimum-cardinality table alone."
+  }
+}

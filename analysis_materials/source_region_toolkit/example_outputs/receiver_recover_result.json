@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "operation": "recover",
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "sink"
+  ],
+  "coefficient_field": "F2",
+  "reference_class_count": 1,
+  "recovery": {
+    "candidate_count": 16,
+    "complete_domain": true,
+    "objectives": {
+      "core": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "joint": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "regional": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "class": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      }
+    }
+  },
+  "status": "passed",
+  "resources": {
+    "elapsed_seconds": 0.001958099950570613,
+    "tracemalloc_peak_bytes": 136497,
+    "memory_scope": "Python allocations, not total process RSS"
+  }
+}

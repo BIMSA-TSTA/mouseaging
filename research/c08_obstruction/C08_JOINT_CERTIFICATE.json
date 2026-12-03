@@ -1,0 +1,312 @@
+{
+  "status": "certified",
+  "case": "C08 original, 16 weeks, t=14/15, F2",
+  "source": "EA_F8 (graph fitted after omitting this animal)",
+  "regions": [
+    "CT",
+    "OB",
+    "HC",
+    "HT",
+    "CB"
+  ],
+  "region_mask": 527,
+  "target": "0x400010406",
+  "graphs": {
+    "U": {
+      "mask": "0x1480442101000e880d0406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "OB->MD",
+        "HC->CT",
+        "HC->OB",
+        "HT->CT",
+        "HT->TL",
+        "HT->PO",
+        "HT->MD",
+        "HT->CB",
+        "TL->HT",
+        "MB->HC",
+        "MB->MD",
+        "PO->HT",
+        "PO->MD",
+        "MD->PO",
+        "CB->OB",
+        "CB->HT"
+      ],
+      "edge_count": 19,
+      "Z_basis": [
+        "0x40002",
+        "0x80400",
+        "0x8000004",
+        "0x400010406",
+        "0x1000080000000",
+        "0x2100000000010400",
+        "0x40000000200000000",
+        "0x400000000200010406",
+        "0x80000000000200010406",
+        "0x400000000000800000406",
+        "0x1000000000000800000000"
+      ],
+      "B_basis": [
+        "0x40002",
+        "0x8000004",
+        "0x80400",
+        "0x1000080000000",
+        "0x40000000200000000",
+        "0x1000000000000800000000",
+        "0x80000000000600000000",
+        "0x400000000600000000",
+        "0x1400000000000400010000"
+      ],
+      "cycle_dimension": 11,
+      "boundary_dimension": 9,
+      "H1": 2
+    },
+    "P": {
+      "mask": "0x4004400010006880d0406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "OB->MD",
+        "HC->CT",
+        "HC->OB",
+        "HT->CT",
+        "HT->TL",
+        "HT->PO",
+        "HT->MD",
+        "TL->HT",
+        "PO->HT",
+        "PO->MD",
+        "CB->OB"
+      ],
+      "edge_count": 14,
+      "Z_basis": [
+        "0x40002",
+        "0x80400",
+        "0x8000004",
+        "0x400010406",
+        "0x1000080000000",
+        "0x40000000200000000",
+        "0x400000000200010406"
+      ],
+      "B_basis": [
+        "0x40002",
+        "0x8000004",
+        "0x80400",
+        "0x1000080000000",
+        "0x40000000200000000",
+        "0x400000000600000000"
+      ],
+      "cycle_dimension": 7,
+      "boundary_dimension": 6,
+      "H1": 1
+    },
+    "R": {
+      "mask": "0x14000000000008080c0406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "HC->CT",
+        "HC->OB",
+        "HT->CT",
+        "HT->CB",
+        "CB->OB",
+        "CB->HT"
+      ],
+      "edge_count": 9,
+      "Z_basis": [
+        "0x40002",
+        "0x80400",
+        "0x8000004",
+        "0x400000000000800000406",
+        "0x1000000000000800000000"
+      ],
+      "B_basis": [
+        "0x40002",
+        "0x8000004",
+        "0x80400",
+        "0x1000000000000800000000"
+      ],
+      "cycle_dimension": 5,
+      "boundary_dimension": 4,
+      "H1": 1
+    },
+    "K": {
+      "mask": "0x1400440001000e880d0406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "OB->MD",
+        "HC->CT",
+        "HC->OB",
+        "HT->CT",
+        "HT->TL",
+        "HT->PO",
+        "HT->MD",
+        "HT->CB",
+        "TL->HT",
+        "PO->HT",
+        "PO->MD",
+        "CB->OB",
+        "CB->HT"
+      ],
+      "edge_count": 16,
+      "Z_basis": [
+        "0x40002",
+        "0x80400",
+        "0x8000004",
+        "0x400010406",
+        "0x1000080000000",
+        "0x40000000200000000",
+        "0x400000000200010406",
+        "0x400000000000800000406",
+        "0x1000000000000800000000"
+      ],
+      "B_basis": [
+        "0x40002",
+        "0x8000004",
+        "0x80400",
+        "0x1000080000000",
+        "0x40000000200000000",
+        "0x1000000000000800000000",
+        "0x400000000600000000",
+        "0x1400000000000400010000"
+      ],
+      "cycle_dimension": 9,
+      "boundary_dimension": 8,
+      "H1": 1
+    },
+    "H": {
+      "mask": "0x4000000000000080c0406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "HC->CT",
+        "HC->OB",
+        "HT->CT",
+        "CB->OB"
+      ],
+      "edge_count": 7,
+      "Z_basis": [
+        "0x40002",
+        "0x80400",
+        "0x8000004"
+      ],
+      "B_basis": [
+        "0x40002",
+        "0x8000004",
+        "0x80400"
+      ],
+      "cycle_dimension": 3,
+      "boundary_dimension": 3,
+      "H1": 0
+    }
+  },
+  "dimensions": {
+    "V_P": 1,
+    "V_R": 1,
+    "V_H": 0,
+    "V_P_intersect_V_R": 1,
+    "obstruction": 1,
+    "b_internal_bound": 1,
+    "e_external_bound": 0,
+    "numerator": 8,
+    "denominator": 7
+  },
+  "quotient": {
+    "numerator_basis": [
+      "0x40002",
+      "0x80400",
+      "0x8000004",
+      "0x1000080000000",
+      "0x40000000200000000",
+      "0x400000000600000000",
+      "0x400000000000c00010000",
+      "0x1000000000000800000000"
+    ],
+    "denominator_basis": [
+      "0x40002",
+      "0x80400",
+      "0x8000004",
+      "0x1000080000000",
+      "0x40000000200000000",
+      "0x400000000600000000",
+      "0x1000000000000800000000"
+    ]
+  },
+  "witnesses": {
+    "P": {
+      "cycle": "0x400010406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "OB->MD",
+        "HT->MD"
+      ],
+      "equivalence_2chain": []
+    },
+    "R": {
+      "cycle": "0x1400000000000000000406",
+      "edges": [
+        "CT->HC",
+        "CT->HT",
+        "OB->HC",
+        "CB->OB",
+        "CB->HT"
+      ],
+      "equivalence_2chain": [
+        [
+          9,
+          1,
+          8
+        ],
+        [
+          9,
+          3,
+          8
+        ]
+      ]
+    },
+    "difference": "0x1400000000000400010000",
+    "difference_2chain_in_U": [
+      [
+        9,
+        1,
+        8
+      ],
+      [
+        9,
+        3,
+        8
+      ]
+    ],
+    "difference_bounds_in_K": true,
+    "difference_2chain_in_K": [
+      [
+        9,
+        1,
+        8
+      ],
+      [
+        9,
+        3,
+        8
+      ]
+    ],
+    "joint_infeasibility_cochain": "0x40002",
+    "quotient_nonzero_cochain": "0x10000"
+  },
+  "scope": "Five fixed graphs only; ranks and explicit witnesses, no refits or regional/source census.",
+  "input_sha256": {
+    "research\\focal_topology\\c08_bridge\\inputs\\C08_BRIDGE_INPUTS.json": "7c5fb7885ce8b004e9bfd094c614e12f3813ff078de353cde1a12b63260dc55d",
+    "research\\source_ensemble\\PANEL_FITS.json": "1292780a94703216c89ae98e11181f37a43ec66674b45b31819a7e12d38a64a3",
+    "research\\focal_topology\\focus_topology\\topology_core.py": "44c1184180dfd9c5231010a0b6d8759f5cb6cbb05c2e1dcc00189171f4800e6a"
+  }
+}

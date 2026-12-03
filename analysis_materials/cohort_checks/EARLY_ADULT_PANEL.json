@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "reference_instances": 25,
+  "reconstructed_instances": 23,
+  "regional_family_retention": {
+    "all": 12,
+    "some": 3,
+    "none": 8
+  },
+  "denominator_source": "Main Table 1: 13 instances at 16-to-59 and 12 at 16-to-92 weeks",
+  "source": "research/regional_family_recovery/PANEL_FAMILIES.csv",
+  "source_sha256": "1bd368deba39e774cdc791a593a780e6b477729c2b5570f9a16683ee62278209"
+}

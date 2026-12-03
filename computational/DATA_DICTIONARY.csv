@@ -1,0 +1,16 @@
+dataset,field,meaning
+processed_feature_responses,feature_id,Stable analytical record identifier matching the feature manifest
+processed_feature_responses,sample columns,"Processed instrument responses, keyed by sample_id in sample_metadata.csv"
+sample_metadata,sample_id,Exact response-matrix column name
+sample_metadata,subject_id,Complete animal identifier joining the ten regional samples
+sample_metadata,age,"AD, EA, MA or OA, corresponding to 3, 16, 59 or 92 weeks"
+sample_metadata,region,"CT, OB, HC, HT, BG, TL, MB, PO, MD or CB"
+module_signals,response,Sum of the fixed module feature responses for one animal and region
+source_graphs,omitted,Label of the complete animal removed before this source fit
+source_graphs,edge_indices,Zero-based indices in source-major order over all ordered distinct pairs of the declared nodes
+module_age_metrics,mean_edges,Mean source-graph edge count within the module and age cohort
+module_age_metrics,F0,Integral of excess weak components over recurrence relaxation 0 to 1
+module_age_metrics,A1,Integral of first path-homology dimension over recurrence relaxation 0 to 1
+module_age_metrics,AS,Integral of the dimension of the aggregate individual-source image span
+module_composition,chemical groups,"Counts of feature records in glycerophospholipid, sphingolipid, other lipid and polar/other groups"
+c08_recurrence_barcodes,"birth, death","Exact recurrence-event fractions, with infinity for essential intervals"

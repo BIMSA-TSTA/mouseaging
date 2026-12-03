@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "fixed_original_reference_later_background": {
+    "MA": "29/30",
+    "OA": "0/30"
+  },
+  "reestimated_reference_registration_per_fixed_threshold": {
+    "4/5": "1/15",
+    "13/15": "1/15"
+  },
+  "conditional_on_registered_reestimated_reference": {
+    "MA": "29/30",
+    "OA": "0/30"
+  },
+  "C08_source_image_somewhere": "12/15",
+  "C08_reference_registered_at_half": "7/15",
+  "C08_PO_required_in_all_registered_half_threshold_profiles": "7/7",
+  "scope": "Saved endpoint records checked separately; no new fit, target redefinition or unconditional-stability claim."
+}

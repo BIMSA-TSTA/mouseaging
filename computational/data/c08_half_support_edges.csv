@@ -1,0 +1,11 @@
+module,age,weeks,source,target,support_count,source_count,recurrence
+C08,AD,3,MB,MD,14,16,7/8
+C08,AD,3,PO,MD,16,16,1
+C08,EA,16,CT,HC,12,15,4/5
+C08,EA,16,OB,HC,15,15,1
+C08,EA,16,OB,MD,9,15,3/5
+C08,EA,16,HC,CT,13,15,13/15
+C08,EA,16,HC,OB,14,15,14/15
+C08,EA,16,HT,CT,14,15,14/15
+C08,EA,16,HT,PO,8,15,8/15
+C08,EA,16,PO,MD,12,15,4/5

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "graphs": 5,
+  "dimensions": {
+    "V_P": 1,
+    "V_R": 1,
+    "V_H": 0,
+    "V_P_intersect_V_R": 1,
+    "obstruction": 1,
+    "b_internal_bound": 1,
+    "e_external_bound": 0,
+    "numerator": 8,
+    "denominator": 7
+  },
+  "counts": {
+    "incidence_kernel_graphs": 5,
+    "full_boundary_kernel_graphs": 5,
+    "two_chain_certificates": 4,
+    "separating_cochain_certificates": 2
+  },
+  "method": "Full forbidden-face matrices and incidence kernels; annihilator intersections, no production-core import",
+  "new_model_fits": 0,
+  "scope": "one fixed C08 source-region obstruction",
+  "certificate_sha256": "56fe42c45b787a320706b45727710136b8a870384c3b3f20a2959473bcc6972e",
+  "code_sha256": {
+    "verify_joint.py": "a7492ea01b48a1768f9b3faad25af4ef5bcc5289871901cc04f28653e6a58a2a",
+    "research/focal_topology/focus_topology/verify_independent.py": "15c53e50a1b0feff9c0bb4a569fb9af782be14ad32f558394931e71b0c1c8c0b"
+  }
+}

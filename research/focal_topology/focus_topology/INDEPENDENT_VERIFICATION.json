@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "method": "Independent incidence-kernel and full forbidden-face matrix reduction; no production core imports",
+  "counts": {
+    "incidence_kernel_graphs": 1121,
+    "full_boundary_kernel_graphs": 592,
+    "fixed_references": 3,
+    "independent_inclusion_rank_checks": 1244,
+    "event_dimension_and_source_image_checks": 248,
+    "conditions": 30,
+    "separating_cochain_certificates": 1104,
+    "registration_rows": 24,
+    "two_chain_certificates": 163,
+    "reconstruction_candidate_checks": 496,
+    "reconstruction_rows": 24
+  },
+  "source_graphs": 450,
+  "predetermined_conditions": 30,
+  "all_reference_sets_exhaustive": true,
+  "all_legal_lift_classes_exhaustive": true,
+  "all_representatives_region_masks_checked": true,
+  "reconstruction_search_complete_by_carrier_minimal_reduction": true,
+  "seconds": 0.43248963356018066,
+  "sha256": {
+    "research/focal_topology/focus_fit/SOURCE_GRAPHS.json": "1149271990847d97834bad1e0c88fe27fba6b04770dfc236cac70903cf63dd25",
+    "topology_core.py": "44c1184180dfd9c5231010a0b6d8759f5cb6cbb05c2e1dcc00189171f4800e6a",
+    "run_focus.py": "7f492df97b3ee401c61a343ff159262d01700a27e2b0af1a0f5bead649526cb6",
+    "verify_independent.py": "15c53e50a1b0feff9c0bb4a569fb9af782be14ad32f558394931e71b0c1c8c0b",
+    "FIXED_REFERENCES.json": "581f4ec93bae7283949fa8486c98629500784d70b2bb3face7b4dcce1d5a59ed",
+    "CONDITIONS.json": "9f2197736c380973f9397c37c074e402f58e599a03c06fef1ddbb0dfb4513e0d",
+    "REGISTRATION_CERTIFICATES.json": "59844a65244d01dcfa83af20e5ffe870426d2976c2b28ba7a8e259abe26678f8",
+    "RECONSTRUCTION_CERTIFICATES.json": "ea59d28712cca8fed1d623a1e30ef6f00c9db34666fbd16ea80d1fd276f28382",
+    "ASSESSMENT.json": "967896ff7e65cefc7a63aeac73d50cbd523f0507b0f7e27cbbb0e217212138b7"
+  }
+}

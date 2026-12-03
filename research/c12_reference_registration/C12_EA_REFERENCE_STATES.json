@@ -1,0 +1,831 @@
+[
+  {
+    "outer_deleted": "EA_F2",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x400000000000040082",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F2",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x1408000000000040082",
+    "U": "0x2815081400102000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F3",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x400000000000040002",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F3",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x81400000000000040082",
+    "U": "0x2815081400102000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F4",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x38ec563b15c60470b8dc6e2",
+    "U": "0x38ec573b15c61470b8de6e2",
+    "H1": 0,
+    "reference_survives_union": false,
+    "registered_lift": false,
+    "classification": "union_filled",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F4",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x38fc7e3f15ef04f3f8fc7e3",
+    "U": "0x38fc7f3f15ef14f3f8fe7e3",
+    "H1": 0,
+    "reference_survives_union": false,
+    "registered_lift": false,
+    "classification": "union_filled",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F5",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x281500140000000040482",
+    "U": "0x2815001400100000c2482",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F5",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x2c15001400203008444a2",
+    "U": "0x2c15081400303008c64a2",
+    "H1": 1,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F6",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x805000000100000c2482",
+    "U": "0x2815001400100000c2482",
+    "H1": 1,
+    "reference_survives_union": true,
+    "registered_lift": true,
+    "classification": "registered",
+    "common_carrier": {
+      "classes": 1,
+      "zero": false,
+      "unique_nonzero": true,
+      "dimension": 0
+    },
+    "registered_source_ids": [
+      "EA_M2"
+    ],
+    "registered_source_count": 1,
+    "registered_native_classes": [
+      "0x500000000000002482"
+    ],
+    "registered_class_count": 1,
+    "registered_region_family": {
+      "minimal_region_masks": [
+        423
+      ],
+      "minimal_region_sets": [
+        [
+          "CT",
+          "OB",
+          "HC",
+          "TL",
+          "PO",
+          "MD"
+        ]
+      ],
+      "necessary_region_mask": 423,
+      "necessary_regions": [
+        "CT",
+        "OB",
+        "HC",
+        "TL",
+        "PO",
+        "MD"
+      ],
+      "minimum_region_number": 6,
+      "witnesses": [
+        {
+          "region_mask": 423,
+          "regions": [
+            "CT",
+            "OB",
+            "HC",
+            "TL",
+            "PO",
+            "MD"
+          ],
+          "z": "0x500000000000082082",
+          "edges": [
+            "CT->HC",
+            "CT->MD",
+            "OB->TL",
+            "HC->OB",
+            "PO->TL",
+            "PO->MD"
+          ],
+          "equivalence_paths": []
+        }
+      ]
+    }
+  },
+  {
+    "outer_deleted": "EA_F6",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0xa15000400100000c2482",
+    "U": "0x2a15081400102000c2482",
+    "H1": 1,
+    "reference_survives_union": true,
+    "registered_lift": true,
+    "classification": "registered",
+    "common_carrier": {
+      "classes": 1,
+      "zero": false,
+      "unique_nonzero": true,
+      "dimension": 0
+    },
+    "registered_source_ids": [
+      "EA_M2"
+    ],
+    "registered_source_count": 1,
+    "registered_native_classes": [
+      "0x500000000000002482"
+    ],
+    "registered_class_count": 1,
+    "registered_region_family": {
+      "minimal_region_masks": [
+        295
+      ],
+      "minimal_region_sets": [
+        [
+          "CT",
+          "OB",
+          "HC",
+          "TL",
+          "MD"
+        ]
+      ],
+      "necessary_region_mask": 295,
+      "necessary_regions": [
+        "CT",
+        "OB",
+        "HC",
+        "TL",
+        "MD"
+      ],
+      "minimum_region_number": 5,
+      "witnesses": [
+        {
+          "region_mask": 295,
+          "regions": [
+            "CT",
+            "OB",
+            "HC",
+            "TL",
+            "MD"
+          ],
+          "z": "0x20000000000000082082",
+          "edges": [
+            "CT->HC",
+            "CT->MD",
+            "OB->TL",
+            "HC->OB",
+            "MD->TL"
+          ],
+          "equivalence_paths": [
+            [
+              "PO",
+              "CT",
+              "MD"
+            ],
+            [
+              "PO",
+              "MD",
+              "TL"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "outer_deleted": "EA_F7",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x281400040000300040082",
+    "U": "0x2815001400103000c2082",
+    "H1": 1,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F7",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x46a14402480103008c2092",
+    "U": "0x46a15483480103008c2092",
+    "H1": 1,
+    "reference_survives_union": false,
+    "registered_lift": false,
+    "classification": "union_filled",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F8",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x1400000000000040082",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_F8",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x2014000000000000c0082",
+    "U": "0x2815081400102000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M1",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x281400040000000040082",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M1",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x281400040010000040082",
+    "U": "0x2815081400102000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M2",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x10281400000000000040082",
+    "U": "0x102815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M2",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x102814000480002000401c2",
+    "U": "0x102815081480102000c21c2",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M3",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x102815000080000000c0082",
+    "U": "0x102815001480100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M3",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x102815000080002000c8482",
+    "U": "0x102815081480102000ca482",
+    "H1": 1,
+    "reference_survives_union": false,
+    "registered_lift": false,
+    "classification": "union_filled",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M4",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x80400100010000040082",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M4",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x81500100010000040082",
+    "U": "0x2815081400102000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M5",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x80400000010000040082",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M5",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x80400002010000040082",
+    "U": "0x2815081420102000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M6",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x2814001000001008c0082",
+    "U": "0x2815001400101008c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M6",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x2c14001480003008c40e2",
+    "U": "0x2c15081480103008c60e2",
+    "H1": 1,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M7",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x14000400000000c0082",
+    "U": "0x2815001400100000c2082",
+    "H1": 0,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M7",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x6815000500000000c0082",
+    "U": "0x6815081500102000c2082",
+    "H1": 1,
+    "reference_survives_union": true,
+    "registered_lift": false,
+    "classification": "no_registered_carrier",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M8",
+    "stage": 1,
+    "A": "0x2815001400100000c2082",
+    "h": "0x500000000000082082",
+    "t": "4/5",
+    "G": "0x42215080002100000420d2",
+    "U": "0x42a15081402100000c20d2",
+    "H1": 0,
+    "reference_survives_union": false,
+    "registered_lift": false,
+    "classification": "union_filled",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  },
+  {
+    "outer_deleted": "EA_M8",
+    "stage": 2,
+    "A": "0x2815081400102000c2082",
+    "h": "0x108000000000082002",
+    "t": "13/15",
+    "G": "0x142a15081182102004420d2",
+    "U": "0x142a15081582102004c20d2",
+    "H1": 0,
+    "reference_survives_union": false,
+    "registered_lift": false,
+    "classification": "union_filled",
+    "common_carrier": {
+      "classes": 0,
+      "zero": false,
+      "unique_nonzero": false,
+      "dimension": null
+    },
+    "registered_source_ids": [],
+    "registered_source_count": 0,
+    "registered_native_classes": [],
+    "registered_class_count": 0,
+    "registered_region_family": null
+  }
+]

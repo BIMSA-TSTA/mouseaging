@@ -1,0 +1,14 @@
+{
+  "animals": 61,
+  "samples": 610,
+  "feature_records": 1547,
+  "modules": 14,
+  "module_signal_reconstruction_relative_error": 0,
+  "extracted_functions": ["assert", "with_seed", "grouped_folds", "cv_glmnet_checked", "adaptive_training_path", "adaptive_path_predict", "select_dependencies_repaired", "select_dependencies", "prepare_selector_input"],
+  "environment": {
+    "R": "4.5.3",
+    "glmnet": "4.1.10",
+    "jsonlite": "2.0.0"
+  },
+  "RNGkind": ["Mersenne-Twister", "Inversion", "Rejection"]
+}

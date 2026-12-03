@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "existing_test": {
+    "contrast": "OA-EA",
+    "first_region": "OB",
+    "second_region": "PO",
+    "effect_log": "1.0570559132417578",
+    "ratio": "2.8778857594144203",
+    "low_ratio": "1.9666967293582756",
+    "high_ratio": "4.402094867570657",
+    "exceedances": "0",
+    "p": "5e-05",
+    "Holm90": "0.0045000000000000005"
+  },
+  "cohort_geometric_means": {
+    "AD": 0.03818183634430183,
+    "EA": 0.09735343624889051,
+    "MA": 0.1649651490498855,
+    "OA": 0.2801720678107417
+  },
+  "cohort_sizes": {
+    "AD": 16,
+    "EA": 15,
+    "MA": 15,
+    "OA": 15
+  },
+  "max_recomputed_log_response_error": 3.552713678800501e-15,
+  "selected_records": [
+    "M0451",
+    "M0453",
+    "M0457",
+    "M0458",
+    "M0465",
+    "M1338"
+  ],
+  "new_significance_tests": false,
+  "interval": "pointwise 95% bootstrap",
+  "holm_family": 90
+}

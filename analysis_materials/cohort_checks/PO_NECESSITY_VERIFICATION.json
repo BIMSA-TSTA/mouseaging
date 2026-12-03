@@ -1,0 +1,378 @@
+{
+  "status": "passed",
+  "vertices": [
+    "CT",
+    "OB",
+    "HC",
+    "HT",
+    "BG",
+    "TL",
+    "MB",
+    "PO",
+    "MD",
+    "CB"
+  ],
+  "region_subsets_per_lift": 1024,
+  "comparisons": [
+    {
+      "treatment": "VL6_removed",
+      "threshold": "1/2",
+      "source_count": 15,
+      "reference_edges": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ],
+        [
+          "HC",
+          "CT"
+        ],
+        [
+          "HC",
+          "OB"
+        ],
+        [
+          "HT",
+          "CT"
+        ],
+        [
+          "HT",
+          "PO"
+        ],
+        [
+          "PO",
+          "MD"
+        ]
+      ],
+      "reference_cycle": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ],
+        [
+          "HT",
+          "CT"
+        ],
+        [
+          "HT",
+          "PO"
+        ],
+        [
+          "PO",
+          "MD"
+        ]
+      ],
+      "target_edges": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ],
+        [
+          "HC",
+          "CT"
+        ],
+        [
+          "HC",
+          "OB"
+        ],
+        [
+          "HT",
+          "CT"
+        ],
+        [
+          "HT",
+          "PO"
+        ],
+        [
+          "PO",
+          "MD"
+        ]
+      ],
+      "result": {
+        "status": "registered",
+        "legal_lift_count": 1,
+        "legal_lifts": [
+          {
+            "cycle": [
+              [
+                "CT",
+                "HC"
+              ],
+              [
+                "OB",
+                "HC"
+              ],
+              [
+                "OB",
+                "MD"
+              ],
+              [
+                "HT",
+                "CT"
+              ],
+              [
+                "HT",
+                "PO"
+              ],
+              [
+                "PO",
+                "MD"
+              ]
+            ],
+            "regions": {
+              "truth_bits_hex": "0x8000800080008000800080008000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080008000800080008000800080008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              "minimal_sets": [
+                [
+                  "CT",
+                  "OB",
+                  "HC",
+                  "HT",
+                  "PO",
+                  "MD"
+                ]
+              ],
+              "necessary_regions": [
+                "CT",
+                "OB",
+                "HC",
+                "HT",
+                "PO",
+                "MD"
+              ],
+              "necessary_mask": 399,
+              "feasible_region_count": 16
+            },
+            "representative_affine_basis": [
+              [
+                [
+                  "CT",
+                  "HC"
+                ],
+                [
+                  "HC",
+                  "CT"
+                ]
+              ],
+              [
+                [
+                  "OB",
+                  "HC"
+                ],
+                [
+                  "HC",
+                  "OB"
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "treatment": "matched_GP6_removed",
+      "threshold": "1/2",
+      "source_count": 15,
+      "reference_edges": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ],
+        [
+          "HC",
+          "CT"
+        ],
+        [
+          "HC",
+          "OB"
+        ],
+        [
+          "HT",
+          "CT"
+        ],
+        [
+          "HT",
+          "PO"
+        ],
+        [
+          "PO",
+          "MD"
+        ]
+      ],
+      "reference_cycle": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ],
+        [
+          "HT",
+          "CT"
+        ],
+        [
+          "HT",
+          "PO"
+        ],
+        [
+          "PO",
+          "MD"
+        ]
+      ],
+      "target_edges": [
+        [
+          "CT",
+          "HC"
+        ],
+        [
+          "OB",
+          "HC"
+        ],
+        [
+          "OB",
+          "MD"
+        ],
+        [
+          "HC",
+          "CT"
+        ],
+        [
+          "HC",
+          "OB"
+        ],
+        [
+          "HT",
+          "CT"
+        ],
+        [
+          "HT",
+          "PO"
+        ],
+        [
+          "TL",
+          "MD"
+        ],
+        [
+          "PO",
+          "MD"
+        ]
+      ],
+      "result": {
+        "status": "registered",
+        "legal_lift_count": 1,
+        "legal_lifts": [
+          {
+            "cycle": [
+              [
+                "CT",
+                "HC"
+              ],
+              [
+                "OB",
+                "HC"
+              ],
+              [
+                "OB",
+                "MD"
+              ],
+              [
+                "HT",
+                "CT"
+              ],
+              [
+                "HT",
+                "PO"
+              ],
+              [
+                "PO",
+                "MD"
+              ]
+            ],
+            "regions": {
+              "truth_bits_hex": "0x8000800080008000800080008000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080008000800080008000800080008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              "minimal_sets": [
+                [
+                  "CT",
+                  "OB",
+                  "HC",
+                  "HT",
+                  "PO",
+                  "MD"
+                ]
+              ],
+              "necessary_regions": [
+                "CT",
+                "OB",
+                "HC",
+                "HT",
+                "PO",
+                "MD"
+              ],
+              "necessary_mask": 399,
+              "feasible_region_count": 16
+            },
+            "representative_affine_basis": [
+              [
+                [
+                  "CT",
+                  "HC"
+                ],
+                [
+                  "HC",
+                  "CT"
+                ]
+              ],
+              [
+                [
+                  "OB",
+                  "HC"
+                ],
+                [
+                  "HC",
+                  "OB"
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "field": "F2",
+  "new_model_fits": 0,
+  "method": "Independent incidence kernels and full forbidden-face row nullspaces, all lift classes and regional masks; no production core import",
+  "registration_rows": 41,
+  "trajectory_events": 5,
+  "cross_K_comparisons": 36,
+  "C12_stages": 2,
+  "counts": {
+    "incidence_kernel_graphs": 1064,
+    "full_boundary_kernel_graphs": 67,
+    "separating_cochain_certificates": 298,
+    "two_chain_certificates": 771,
+    "all_representative_region_truth_entries": 26624,
+    "registration_rows": 41,
+    "complete_carrier_three_deletion_lower_bounds": 48,
+    "C12_carrier_completion_checks": 48
+  },
+  "verified_output_sha256": {
+    "C08_REGIONAL_TRAJECTORY.json": "b3eb6834794a94ea8288578315af90b740c2f4294d4d42e960dfc240ac078a27",
+    "CROSS_K_SCALE_REGISTRATION.json": "17b0431f9d5bdd1ab4ce816471de4620e36e7eebeb79a94a92eb70b2c305e966",
+    "C12_RESIDUAL_FILLING.json": "4ece8f2d543965f8495981e9487575baee38465baf812ccfd99994422f557d3f",
+    "REGISTRATION_REFERENCES.json": "0a6b7d1270bf1e72db9577d7ec2622331aec7fa65b4b15e3819af9f4ac43400c",
+    "SOURCE_BINDINGS.json": "0fd04dac3ad1ace5168c0c449594a4e8df89c135e8ef668d78156fdaf5550b7d"
+  },
+  "code_sha256": {
+    "verify_bounded.py": "5ee0c09115ddb2c6271e141b6b85d08bff9d41ee5be6c7591f4e126a0c0c0432",
+    "research/focal_topology/focus_topology/verify_independent.py": "15c53e50a1b0feff9c0bb4a569fb9af782be14ad32f558394931e71b0c1c8c0b"
+  },
+  "protocol_sha256": "8029ee23c955dd14c2d190c855c30ca3e6624af37f570aef56588b3c3175cb75"
+}

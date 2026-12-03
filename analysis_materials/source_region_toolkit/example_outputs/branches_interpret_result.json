@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "operation": "interpret",
+  "vertices": [
+    "v0",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+  ],
+  "coefficient_field": "F2",
+  "reference_class_count": 1,
+  "classes": [
+    {
+      "H1_dimension": 1,
+      "boundary_rank": 2,
+      "representative_count": 4,
+      "representative_affine_base": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v1",
+          "v2"
+        ],
+        [
+          "v2",
+          "v3"
+        ],
+        [
+          "v3",
+          "v0"
+        ]
+      ],
+      "representative_affine_basis": [
+        [
+          [
+            "v0",
+            "v1"
+          ],
+          [
+            "v0",
+            "v4"
+          ],
+          [
+            "v1",
+            "v2"
+          ],
+          [
+            "v4",
+            "v2"
+          ]
+        ],
+        [
+          [
+            "v0",
+            "v1"
+          ],
+          [
+            "v0",
+            "v5"
+          ],
+          [
+            "v1",
+            "v2"
+          ],
+          [
+            "v5",
+            "v2"
+          ]
+        ]
+      ],
+      "regions": {
+        "truth_bits_hex": "0xa000a000a0008000",
+        "minimal_sets": [
+          [
+            "v0",
+            "v1",
+            "v2",
+            "v3"
+          ],
+          [
+            "v0",
+            "v2",
+            "v3",
+            "v4"
+          ],
+          [
+            "v0",
+            "v2",
+            "v3",
+            "v5"
+          ]
+        ],
+        "necessary_regions": [
+          "v0",
+          "v2",
+          "v3"
+        ],
+        "necessary_mask": 13,
+        "feasible_region_count": 7
+      },
+      "source_labels": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "source_union_groups": [
+        {
+          "union_edges": [],
+          "coalition_masks": [
+            0
+          ],
+          "regions": {
+            "truth_bits_hex": "0x0",
+            "minimal_sets": [],
+            "necessary_regions": [],
+            "necessary_mask": null,
+            "feasible_region_count": 0
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v1"
+            ],
+            [
+              "v1",
+              "v2"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ]
+          ],
+          "coalition_masks": [
+            1
+          ],
+          "regions": {
+            "truth_bits_hex": "0x8000800080008000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v1",
+                "v2",
+                "v3"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v1",
+              "v2",
+              "v3"
+            ],
+            "necessary_mask": 15,
+            "feasible_region_count": 4
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v4"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ],
+            [
+              "v4",
+              "v2"
+            ]
+          ],
+          "coalition_masks": [
+            2
+          ],
+          "regions": {
+            "truth_bits_hex": "0xa0000000a0000000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v4"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v2",
+              "v3",
+              "v4"
+            ],
+            "necessary_mask": 29,
+            "feasible_region_count": 4
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v1"
+            ],
+            [
+              "v0",
+              "v4"
+            ],
+            [
+              "v1",
+              "v2"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ],
+            [
+              "v4",
+              "v2"
+            ]
+          ],
+          "coalition_masks": [
+            3
+          ],
+          "regions": {
+            "truth_bits_hex": "0xa0008000a0008000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v1",
+                "v2",
+                "v3"
+              ],
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v4"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v2",
+              "v3"
+            ],
+            "necessary_mask": 13,
+            "feasible_region_count": 6
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v5"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ],
+            [
+              "v5",
+              "v2"
+            ]
+          ],
+          "coalition_masks": [
+            4
+          ],
+          "regions": {
+            "truth_bits_hex": "0xa000a00000000000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v5"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v2",
+              "v3",
+              "v5"
+            ],
+            "necessary_mask": 45,
+            "feasible_region_count": 4
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v1"
+            ],
+            [
+              "v0",
+              "v5"
+            ],
+            [
+              "v1",
+              "v2"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ],
+            [
+              "v5",
+              "v2"
+            ]
+          ],
+          "coalition_masks": [
+            5
+          ],
+          "regions": {
+            "truth_bits_hex": "0xa000a00080008000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v1",
+                "v2",
+                "v3"
+              ],
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v5"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v2",
+              "v3"
+            ],
+            "necessary_mask": 13,
+            "feasible_region_count": 6
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v4"
+            ],
+            [
+              "v0",
+              "v5"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ],
+            [
+              "v4",
+              "v2"
+            ],
+            [
+              "v5",
+              "v2"
+            ]
+          ],
+          "coalition_masks": [
+            6
+          ],
+          "regions": {
+            "truth_bits_hex": "0xa000a000a0000000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v4"
+              ],
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v5"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v2",
+              "v3"
+            ],
+            "necessary_mask": 13,
+            "feasible_region_count": 6
+          }
+        },
+        {
+          "union_edges": [
+            [
+              "v0",
+              "v1"
+            ],
+            [
+              "v0",
+              "v4"
+            ],
+            [
+              "v0",
+              "v5"
+            ],
+            [
+              "v1",
+              "v2"
+            ],
+            [
+              "v2",
+              "v3"
+            ],
+            [
+              "v3",
+              "v0"
+            ],
+            [
+              "v4",
+              "v2"
+            ],
+            [
+              "v5",
+              "v2"
+            ]
+          ],
+          "coalition_masks": [
+            7
+          ],
+          "regions": {
+            "truth_bits_hex": "0xa000a000a0008000",
+            "minimal_sets": [
+              [
+                "v0",
+                "v1",
+                "v2",
+                "v3"
+              ],
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v4"
+              ],
+              [
+                "v0",
+                "v2",
+                "v3",
+                "v5"
+              ]
+            ],
+            "necessary_regions": [
+              "v0",
+              "v2",
+              "v3"
+            ],
+            "necessary_mask": 13,
+            "feasible_region_count": 7
+          }
+        }
+      ],
+      "coalition_count": 8
+    }
+  ],
+  "status": "passed",
+  "resources": {
+    "elapsed_seconds": 0.003381200018338859,
+    "tracemalloc_peak_bytes": 138343,
+    "memory_scope": "Python allocations, not total process RSS"
+  }
+}

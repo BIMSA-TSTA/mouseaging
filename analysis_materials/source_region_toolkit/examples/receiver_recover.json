@@ -1,0 +1,83 @@
+{
+  "operation": "recover",
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "sink"
+  ],
+  "reference": {
+    "edges": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "classes": [
+      {
+        "cycle": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          [
+            "c",
+            "a"
+          ]
+        ]
+      }
+    ],
+    "sources": {
+      "reference": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "a"
+        ]
+      ]
+    }
+  },
+  "target": {
+    "edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "a"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ]
+  }
+}

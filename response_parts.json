@@ -1,0 +1,26 @@
+{
+  "response_file": "computational/data/processed_feature_responses.csv",
+  "sha256": "fdc7e004fdbaa178e49383638d3ea2055a852aaa1d6ce047b01ce4e662220f99",
+  "parts": [
+    {
+      "path": "computational/data/response_parts/Response_Matrix_Part_01.csv",
+      "rows": 387,
+      "sha256": "809efdfa520d1c9dc15bd5ebb610fd21ee140a820066e04d3f2b3163cd6f330e"
+    },
+    {
+      "path": "computational/data/response_parts/Response_Matrix_Part_02.csv",
+      "rows": 387,
+      "sha256": "f6b7ebc615d26311031e68ad1edfdc9859d8c16cbdb2db4ba0cf77fde7552247"
+    },
+    {
+      "path": "computational/data/response_parts/Response_Matrix_Part_03.csv",
+      "rows": 387,
+      "sha256": "ba03af66a3eb3c9514544005cf60de66b56ff0b9d71744b0fb3be60d5ab141f0"
+    },
+    {
+      "path": "computational/data/response_parts/Response_Matrix_Part_04.csv",
+      "rows": 386,
+      "sha256": "3e585089dfa2a2901b3076c06407a6e2f7103792ca0900eb411176416ae06fbf"
+    }
+  ]
+}

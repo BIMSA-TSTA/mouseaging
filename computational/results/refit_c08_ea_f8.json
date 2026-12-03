@@ -1,0 +1,148 @@
+{
+  "source_graphs": [
+    {
+      "module": "C08",
+      "age": "EA",
+      "omitted": "EA_F8",
+      "training_ids": ["EA_M1", "EA_M8", "EA_M7", "EA_M4", "EA_M3", "EA_M5", "EA_M2", "EA_F2", "EA_M6", "EA_F4", "EA_F3", "EA_F7", "EA_F5", "EA_F6"],
+      "foldid": [3, 3, 2, 1, 1, 5, 4, 3, 2, 4, 2, 1, 4, 5],
+      "edge_indices": [1, 2, 10, 16, 18, 19, 27, 31, 33, 34, 48, 66, 70, 82],
+      "matches_supplied_graph": true,
+      "coefficients": [
+        {
+          "source": "HC",
+          "target": "CT",
+          "coefficient": 0.18733903905878102,
+          "standardized_abs": 0.13679959270122602,
+          "relative_lambda": 0.62605165720148204,
+          "retained": true
+        },
+        {
+          "source": "HT",
+          "target": "CT",
+          "coefficient": 0.24041519817698234,
+          "standardized_abs": 0.20230823980188054,
+          "relative_lambda": 0.62605165720148204,
+          "retained": true
+        },
+        {
+          "source": "HC",
+          "target": "OB",
+          "coefficient": 0.1944245114291549,
+          "standardized_abs": 0.17641336022851797,
+          "relative_lambda": 0.73182422190761753,
+          "retained": true
+        },
+        {
+          "source": "CB",
+          "target": "OB",
+          "coefficient": 0.0034095259118549562,
+          "standardized_abs": 0.018447884057922519,
+          "relative_lambda": 0.73182422190761753,
+          "retained": true
+        },
+        {
+          "source": "CT",
+          "target": "HC",
+          "coefficient": 0.035530465854190126,
+          "standardized_abs": 0.048656894359124458,
+          "relative_lambda": 0.53556669177068983,
+          "retained": true
+        },
+        {
+          "source": "OB",
+          "target": "HC",
+          "coefficient": 0.27536582212654104,
+          "standardized_abs": 0.30347965347913425,
+          "relative_lambda": 0.53556669177068983,
+          "retained": true
+        },
+        {
+          "source": "CT",
+          "target": "HT",
+          "coefficient": 0.12012446651084097,
+          "standardized_abs": 0.1427512169073781,
+          "relative_lambda": 0.45815976690544913,
+          "retained": true
+        },
+        {
+          "source": "TL",
+          "target": "HT",
+          "coefficient": 0.068644660386086229,
+          "standardized_abs": 0.090772786447208542,
+          "relative_lambda": 0.45815976690544913,
+          "retained": true
+        },
+        {
+          "source": "PO",
+          "target": "HT",
+          "coefficient": 0.23118245202772694,
+          "standardized_abs": 0.33872935137046228,
+          "relative_lambda": 0.45815976690544913,
+          "retained": true
+        },
+        {
+          "source": "HT",
+          "target": "TL",
+          "coefficient": 0.25559359934663628,
+          "standardized_abs": 0.19328629769684447,
+          "relative_lambda": 0.73182422190761753,
+          "retained": true
+        },
+        {
+          "source": "HC",
+          "target": "MB",
+          "coefficient": -3.8001662394563773e-16,
+          "standardized_abs": 1.6653345369377351e-16,
+          "relative_lambda": 1,
+          "retained": false
+        },
+        {
+          "source": "HT",
+          "target": "PO",
+          "coefficient": 0.4457322935649049,
+          "standardized_abs": 0.30421185574077492,
+          "relative_lambda": 0.62605165720148204,
+          "retained": true
+        },
+        {
+          "source": "OB",
+          "target": "MD",
+          "coefficient": -0.27621179026914683,
+          "standardized_abs": 0.18618371392196453,
+          "relative_lambda": 0.391940677484722,
+          "retained": true
+        },
+        {
+          "source": "HT",
+          "target": "MD",
+          "coefficient": 0.1090553089218544,
+          "standardized_abs": 0.076863805312109179,
+          "relative_lambda": 0.391940677484722,
+          "retained": true
+        },
+        {
+          "source": "PO",
+          "target": "MD",
+          "coefficient": 0.35973615539642045,
+          "standardized_abs": 0.37149854975265556,
+          "relative_lambda": 0.391940677484722,
+          "retained": true
+        },
+        {
+          "source": "OB",
+          "target": "CB",
+          "coefficient": 6.007071412922067e-16,
+          "standardized_abs": 1.1102230246251568e-16,
+          "relative_lambda": 1,
+          "retained": false
+        }
+      ]
+    }
+  ],
+  "all_graphs_match": true,
+  "environment": {
+    "R": "4.5.3",
+    "glmnet": "4.1.10"
+  }
+}

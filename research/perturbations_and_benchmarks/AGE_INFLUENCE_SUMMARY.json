@@ -1,0 +1,878 @@
+{
+  "status": "computed",
+  "profiles": 1022,
+  "results": {
+    "primary": {
+      "metrics": {
+        "late_early_edges": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "1311/1523",
+          "maximum": "1311/1523",
+          "min_float": 0.860801050558109,
+          "max_float": 0.860801050558109
+        },
+        "late_early_other12": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "619/1241",
+          "maximum": "619/1241",
+          "min_float": 0.49879129734085415,
+          "max_float": 0.49879129734085415
+        },
+        "late_early_H1": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "3/16",
+          "maximum": "3/16",
+          "min_float": 0.1875,
+          "max_float": 0.1875
+        },
+        "late_early_source_image": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "2/13",
+          "maximum": "2/13",
+          "min_float": 0.15384615384615385,
+          "max_float": 0.15384615384615385
+        },
+        "C03_C12_share_positive_late_gains": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "594/821",
+          "maximum": "594/821",
+          "min_float": 0.7235079171741778,
+          "max_float": 0.7235079171741778
+        },
+        "positive_late_modules": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "9",
+          "maximum": "9",
+          "min_float": 9.0,
+          "max_float": 9.0
+        },
+        "edge_ratio_minus_H1_ratio": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "16407/24368",
+          "maximum": "16407/24368",
+          "min_float": 0.673301050558109,
+          "max_float": 0.673301050558109
+        }
+      },
+      "C03_C12_top_two_late_gain_cases": 1,
+      "middle_late_cases": 1,
+      "top_two_order_counts": {
+        "C03,C12": 1
+      },
+      "gap_positive_cases": 1,
+      "gap_total_cases": 1,
+      "age_totals": {
+        "AD": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "561/16",
+            "maximum": "561/16",
+            "min_float": 35.0625,
+            "max_float": 35.0625
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "3/8",
+            "maximum": "3/8",
+            "min_float": 0.375,
+            "max_float": 0.375
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1/16",
+            "maximum": "1/16",
+            "min_float": 0.0625,
+            "max_float": 0.0625
+          }
+        },
+        "EA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1523/15",
+            "maximum": "1523/15",
+            "min_float": 101.53333333333333,
+            "max_float": 101.53333333333333
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "16/15",
+            "maximum": "16/15",
+            "min_float": 1.0666666666666667,
+            "max_float": 1.0666666666666667
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "13/15",
+            "maximum": "13/15",
+            "min_float": 0.8666666666666667,
+            "max_float": 0.8666666666666667
+          }
+        },
+        "MA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "219/5",
+            "maximum": "219/5",
+            "min_float": 43.8,
+            "max_float": 43.8
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "0",
+            "min_float": 0.0,
+            "max_float": 0.0
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "0",
+            "min_float": 0.0,
+            "max_float": 0.0
+          }
+        },
+        "OA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "437/5",
+            "maximum": "437/5",
+            "min_float": 87.4,
+            "max_float": 87.4
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1/5",
+            "maximum": "1/5",
+            "min_float": 0.2,
+            "max_float": 0.2
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "2/15",
+            "maximum": "2/15",
+            "min_float": 0.13333333333333333,
+            "max_float": 0.13333333333333333
+          }
+        }
+      }
+    },
+    "pair": {
+      "metrics": {
+        "late_early_edges": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "137/209",
+          "maximum": "1681/1007",
+          "min_float": 0.6555023923444976,
+          "max_float": 1.6693147964250248
+        },
+        "late_early_other12": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "101/240",
+          "maximum": "1151/767",
+          "min_float": 0.42083333333333334,
+          "max_float": 1.5006518904823989
+        },
+        "late_early_H1": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "0",
+          "maximum": "22/5",
+          "min_float": 0.0,
+          "max_float": 4.4
+        },
+        "late_early_source_image": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "0",
+          "maximum": "21/2",
+          "min_float": 0.0,
+          "max_float": 10.5
+        },
+        "C03_C12_share_positive_late_gains": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "97/257",
+          "maximum": "197/245",
+          "min_float": 0.377431906614786,
+          "max_float": 0.8040816326530612
+        },
+        "positive_late_modules": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "6",
+          "maximum": "14",
+          "min_float": 6.0,
+          "max_float": 14.0
+        },
+        "edge_ratio_minus_H1_ratio": {
+          "defined": 225,
+          "undefined": 0,
+          "minimum": "-5711/1640",
+          "maximum": "8212/7049",
+          "min_float": -3.482317073170732,
+          "max_float": 1.1649879415519933
+        }
+      },
+      "C03_C12_top_two_late_gain_cases": 187,
+      "middle_late_cases": 225,
+      "top_two_order_counts": {
+        "C12,C03": 115,
+        "C13,C03": 13,
+        "C13,C12": 8,
+        "C03,C12": 72,
+        "C12,C13": 8,
+        "C12,C02": 6,
+        "C03,C06": 2,
+        "C03,C13": 1
+      },
+      "gap_positive_cases": 134,
+      "gap_total_cases": 225,
+      "age_totals": {
+        "AD": {
+          "mean_edges": {
+            "defined": 16,
+            "undefined": 0,
+            "minimum": "192/5",
+            "maximum": "1009/15",
+            "min_float": 38.4,
+            "max_float": 67.26666666666667
+          },
+          "A1": {
+            "defined": 16,
+            "undefined": 0,
+            "minimum": "1/15",
+            "maximum": "11/15",
+            "min_float": 0.06666666666666667,
+            "max_float": 0.7333333333333333
+          },
+          "AS": {
+            "defined": 16,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "2/5",
+            "min_float": 0.0,
+            "max_float": 0.4
+          }
+        },
+        "EA": {
+          "mean_edges": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "1007/14",
+            "maximum": "836/7",
+            "min_float": 71.92857142857143,
+            "max_float": 119.42857142857143
+          },
+          "A1": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "5/14",
+            "maximum": "15/14",
+            "min_float": 0.35714285714285715,
+            "max_float": 1.0714285714285714
+          },
+          "AS": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "1/7",
+            "maximum": "11/14",
+            "min_float": 0.14285714285714285,
+            "max_float": 0.7857142857142857
+          }
+        },
+        "MA": {
+          "mean_edges": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "515/14",
+            "maximum": "703/7",
+            "min_float": 36.785714285714285,
+            "max_float": 100.42857142857143
+          },
+          "A1": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "1/2",
+            "min_float": 0.0,
+            "max_float": 0.5
+          },
+          "AS": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "1/2",
+            "min_float": 0.0,
+            "max_float": 0.5
+          }
+        },
+        "OA": {
+          "mean_edges": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "548/7",
+            "maximum": "1681/14",
+            "min_float": 78.28571428571429,
+            "max_float": 120.07142857142857
+          },
+          "A1": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "11/7",
+            "min_float": 0.0,
+            "max_float": 1.5714285714285714
+          },
+          "AS": {
+            "defined": 15,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "3/2",
+            "min_float": 0.0,
+            "max_float": 1.5
+          }
+        }
+      }
+    },
+    "mean_log": {
+      "metrics": {
+        "late_early_edges": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "1269/1676",
+          "maximum": "1269/1676",
+          "min_float": 0.7571599045346062,
+          "max_float": 0.7571599045346062
+        },
+        "late_early_other12": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "303/365",
+          "maximum": "303/365",
+          "min_float": 0.8301369863013699,
+          "max_float": 0.8301369863013699
+        },
+        "late_early_H1": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "11/7",
+          "maximum": "11/7",
+          "min_float": 1.5714285714285714,
+          "max_float": 1.5714285714285714
+        },
+        "late_early_source_image": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "2",
+          "maximum": "2",
+          "min_float": 2.0,
+          "max_float": 2.0
+        },
+        "C03_C12_share_positive_late_gains": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "245/703",
+          "maximum": "245/703",
+          "min_float": 0.3485064011379801,
+          "max_float": 0.3485064011379801
+        },
+        "positive_late_modules": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "11",
+          "maximum": "11",
+          "min_float": 11.0,
+          "max_float": 11.0
+        },
+        "edge_ratio_minus_H1_ratio": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "-9553/11732",
+          "maximum": "-9553/11732",
+          "min_float": -0.8142686668939653,
+          "max_float": -0.8142686668939653
+        }
+      },
+      "C03_C12_top_two_late_gain_cases": 0,
+      "middle_late_cases": 1,
+      "top_two_order_counts": {
+        "C13,C12": 1
+      },
+      "gap_positive_cases": 0,
+      "gap_total_cases": 1,
+      "age_totals": {
+        "AD": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "747/16",
+            "maximum": "747/16",
+            "min_float": 46.6875,
+            "max_float": 46.6875
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "3/8",
+            "maximum": "3/8",
+            "min_float": 0.375,
+            "max_float": 0.375
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1/8",
+            "maximum": "1/8",
+            "min_float": 0.125,
+            "max_float": 0.125
+          }
+        },
+        "EA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1676/15",
+            "maximum": "1676/15",
+            "min_float": 111.73333333333333,
+            "max_float": 111.73333333333333
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "7/15",
+            "maximum": "7/15",
+            "min_float": 0.4666666666666667,
+            "max_float": 0.4666666666666667
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1/3",
+            "maximum": "1/3",
+            "min_float": 0.3333333333333333,
+            "max_float": 0.3333333333333333
+          }
+        },
+        "MA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "269/5",
+            "maximum": "269/5",
+            "min_float": 53.8,
+            "max_float": 53.8
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "0",
+            "min_float": 0.0,
+            "max_float": 0.0
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "0",
+            "min_float": 0.0,
+            "max_float": 0.0
+          }
+        },
+        "OA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "423/5",
+            "maximum": "423/5",
+            "min_float": 84.6,
+            "max_float": 84.6
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "11/15",
+            "maximum": "11/15",
+            "min_float": 0.7333333333333333,
+            "max_float": 0.7333333333333333
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "2/3",
+            "maximum": "2/3",
+            "min_float": 0.6666666666666666,
+            "max_float": 0.6666666666666666
+          }
+        }
+      }
+    },
+    "fold1025": {
+      "metrics": {
+        "late_early_edges": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "149/135",
+          "maximum": "149/135",
+          "min_float": 1.1037037037037036,
+          "max_float": 1.1037037037037036
+        },
+        "late_early_other12": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "868/1185",
+          "maximum": "868/1185",
+          "min_float": 0.7324894514767932,
+          "max_float": 0.7324894514767932
+        },
+        "late_early_H1": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "9/11",
+          "maximum": "9/11",
+          "min_float": 0.8181818181818182,
+          "max_float": 0.8181818181818182
+        },
+        "late_early_source_image": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "8/7",
+          "maximum": "8/7",
+          "min_float": 1.1428571428571428,
+          "max_float": 1.1428571428571428
+        },
+        "C03_C12_share_positive_late_gains": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "294/503",
+          "maximum": "294/503",
+          "min_float": 0.584493041749503,
+          "max_float": 0.584493041749503
+        },
+        "positive_late_modules": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "10",
+          "maximum": "10",
+          "min_float": 10.0,
+          "max_float": 10.0
+        },
+        "edge_ratio_minus_H1_ratio": {
+          "defined": 1,
+          "undefined": 0,
+          "minimum": "424/1485",
+          "maximum": "424/1485",
+          "min_float": 0.2855218855218855,
+          "max_float": 0.2855218855218855
+        }
+      },
+      "C03_C12_top_two_late_gain_cases": 1,
+      "middle_late_cases": 1,
+      "top_two_order_counts": {
+        "C12,C03": 1
+      },
+      "gap_positive_cases": 1,
+      "gap_total_cases": 1,
+      "age_totals": {
+        "AD": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "289/8",
+            "maximum": "289/8",
+            "min_float": 36.125,
+            "max_float": 36.125
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1/8",
+            "maximum": "1/8",
+            "min_float": 0.125,
+            "max_float": 0.125
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "0",
+            "maximum": "0",
+            "min_float": 0.0,
+            "max_float": 0.0
+          }
+        },
+        "EA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "90",
+            "maximum": "90",
+            "min_float": 90.0,
+            "max_float": 90.0
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "11/15",
+            "maximum": "11/15",
+            "min_float": 0.7333333333333333,
+            "max_float": 0.7333333333333333
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "7/15",
+            "maximum": "7/15",
+            "min_float": 0.4666666666666667,
+            "max_float": 0.4666666666666667
+          }
+        },
+        "MA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "653/15",
+            "maximum": "653/15",
+            "min_float": 43.53333333333333,
+            "max_float": 43.53333333333333
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "4/15",
+            "maximum": "4/15",
+            "min_float": 0.26666666666666666,
+            "max_float": 0.26666666666666666
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "1/15",
+            "maximum": "1/15",
+            "min_float": 0.06666666666666667,
+            "max_float": 0.06666666666666667
+          }
+        },
+        "OA": {
+          "mean_edges": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "298/3",
+            "maximum": "298/3",
+            "min_float": 99.33333333333333,
+            "max_float": 99.33333333333333
+          },
+          "A1": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "3/5",
+            "maximum": "3/5",
+            "min_float": 0.6,
+            "max_float": 0.6
+          },
+          "AS": {
+            "defined": 1,
+            "undefined": 0,
+            "minimum": "8/15",
+            "maximum": "8/15",
+            "min_float": 0.5333333333333333,
+            "max_float": 0.5333333333333333
+          }
+        }
+      }
+    }
+  },
+  "inputs": {
+    "research\\perturbations_and_benchmarks\\cells\\pair__C01__AD.json": "2d36fd64863bd1ac12f877e3623b129d41c3e0e4b92be0e160e5e19d11735121",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C01__EA.json": "f20bda89eb620493dd81a1eb01fe13d70fb6ee007b95f25970b7106259dc848a",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C01__MA.json": "f8d9dfa3bb7010cf70edb4de47347d9166a6d8ea83256911fcf67279eb5e0189",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C01__OA.json": "5ffa106ba0d7849891b0023f7cd98fb581cd734820e1f8a37017edd09ebd8280",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C02__AD.json": "43a4953f0025435c2650dfb5023ad36b4be975960377cdd0b21f28d03c5e1146",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C02__EA.json": "b04e82cfb135d46aec39756e03a74e8472f163e3e1f750c098629acd23018583",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C02__MA.json": "22fd1fd1b69b489dece5ebfd82fb6a8785dabd995d1190c3d57897511bc153e0",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C02__OA.json": "558273b7b2a4d643ceef398b26b36b42ac29f9049d50b0a21e5835ee7571fe1e",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C03__AD.json": "61af357953025510902498c2e66bf5ffcb4eb447025dafe2f189d6ad4562db39",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C03__EA.json": "4a940e4bbc01789cb4a017950429acf0390b524c8442eaf0b078113624187968",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C03__MA.json": "aa92a202f0911477ddc44c33077fa079042ccd80005fdb08b0cfc37e71c75121",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C03__OA.json": "f2d148d988991ca97f3162eaa62e30bb84cf070ce20ead9f5ba77f892c115f4e",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C04__AD.json": "bc85141553253fa39024a5dcbc4608aaed7bf3a13cb5adee1c08bc2c1039a689",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C04__EA.json": "9e3034034da7ad8ea3addb032be0c74c4ee993bc2d93fd923518fc91ad49e22b",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C04__MA.json": "e712cba185e3688008aef67adef694de923476670b78935478407edad27af427",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C04__OA.json": "fcac250b1bbbda00fe010f7266a39fb864e7f0dacd3adf9c2544c0e40496c142",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C05__AD.json": "925d9f0bbe44ee7aa63483484b0266b1e39cec1b4f83e6a60b7c50732fc95406",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C05__EA.json": "258dafb1f78ee8ae1448fd4b7f22ef36e4b5cc8ddf1987f91d1ce4f26644e1c5",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C05__MA.json": "19a1f973523211fa57328113f3baadb2efb444fd311b45256c782a15e32f9229",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C05__OA.json": "6f97ac7f530aa019ea4ce23c5c806caad78b42f19de11520ed481a71ab8d055e",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C06__AD.json": "0b45c7d62c102e6be40e9e7100ab59acb7d4c8e050d51f0cdb87899db26313af",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C06__EA.json": "bbf50d61fff8536b4eb5fd3b748ce074837e2edac9f4e0680f2c097d505014fd",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C06__MA.json": "1247058b2b2ffc7e4c6034d63197b7d480a9150f9e50b2cfe4372bd21e0434d5",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C06__OA.json": "a25724515e95fee0950790f8fe0d164eb0dd14f720814f9cd56294ca10ed8083",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C07__AD.json": "20bcb67f9c52d53d6c028e41cd85b43ec0445f1101f9d5cdadfa255be5126dde",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C07__EA.json": "3455006a533bf6a4e8591816a5eca13c960c50e0d3401ae8337771a339621fe6",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C07__MA.json": "4c8d7cdf0da9601a1f33a471c295ab00fea8a36f6ea893e78097470e6e2c4359",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C07__OA.json": "891aef041f43d54b60a14484c530a6cdffac0aecd4f2450a7395f7063b2fc2d3",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C08__AD.json": "92d275616caef8d66fb5de57d3c2592242ba966c035cc87e7b01a806d453fd26",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C08__EA.json": "eac4d8c9547242c54050e508c2a004cbb1503c3a5c3ba6041f16ec4509853584",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C08__MA.json": "ba45652e5c07efec0d57fb11f4320468c14dd77110486a92c88da90ee85deb68",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C08__OA.json": "0d5ebd5f6ca64e55e9c32f25dd37f019d6c146255ac6124a9621718a7773469c",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C09__AD.json": "6862b452f9f7bdbe59de9342817473a0a0e7eac903d5197ba50400c5dc58117e",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C09__EA.json": "da0610eaa25e916854643d255d2f77ab266acfeb969079df0f3c59a204391e0f",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C09__MA.json": "522d0ef6fd6a996cfcb6ff39dc2caef8ff580957eb6e1349a5a8eb7ece7f56c4",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C09__OA.json": "1f680f1db44b07aa3e9ce66a5d381a1d6c0d4b9ff2b8973f29d4a21434d9092e",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C10__AD.json": "78f860695df6a0df1d497c0bfe86b425542223f7513c49046629eaf124579eb2",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C10__EA.json": "ff8c4f7d7a3d9e28b4b1d0945b6975d34f3435523d5e265dfad828b45aba236a",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C10__MA.json": "4acbba6e1d62f2b2b1bebc2f680d18fd7e832c3956e253ac5c96661a1291c917",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C10__OA.json": "6e5e04b47fc0131f0ee73d695c115d7e8386afcfff0ff675a40591081b5483cc",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C11__AD.json": "02270c8d5646e4ebf23bf88610853dd78e1469ed3b8b9136ad1ebc8291199b55",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C11__EA.json": "46d0757627f457425cc12c07bf3f82db21662809ece6aeb170b3fa3824ec7f8e",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C11__MA.json": "4a24a94292af782af12bfdd22d90f5a2ec862f96a064a11c4e665b83efcc8795",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C11__OA.json": "229575ae5c92ea6d6af5c6c1881bdff25b2e6303af1cf97c31dec67a5453c953",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C12__AD.json": "9a6b5eb191237f4d744b0f7df20d3d02f42948919761a215e2a8b4b16f04c738",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C12__EA.json": "3b4d264a7144e0c64e090ccfde50a517d48be9cc5ec9e477d0e5a300cf38d4e5",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C12__MA.json": "b10ab9595fbc743c58840f88ae010b5c8d40dea6e7fbc07c364b4ad249777ef2",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C12__OA.json": "6b1a4895905256bd30cb15754032c6a7d1b04416328706192573e218c37e6534",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C13__AD.json": "6ee38f37ed33bd1ad60355adfe75b30d789962c6df0b30f4f4f89a5b1d51b491",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C13__EA.json": "6f078213efd9384ecd0cf57a0cf63285984822b2afc9c99b4e4fc7feef2105f4",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C13__MA.json": "f4bc2a02afc8ae869ffeaa2237c0b145ccb2c21798a9050ee0b1efb7fefb5fce",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C13__OA.json": "be96f6a8c22f50bfda8a932752f971afb9d4244f047816e8adbfaf502bcceb1f",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C14__AD.json": "17b1fce82b2220a4a3212eaad0238713d9603fb5493869a79d289225306f8770",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C14__EA.json": "4c559de58dc74f2ed2c01096a920db21b284664e70144b74d1d974d0878f0b2c",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C14__MA.json": "aea9898ad2b97b72945957de300fb1c8d66dbe192d12ac9139fb29ff8e7a43df",
+    "research\\perturbations_and_benchmarks\\cells\\pair__C14__OA.json": "55382882f8869239d436ba04bb48d7f24d701ccbc83b1ee75a6185676b129ddc",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C01__AD.json": "0184ba04619090ecf95b6a3941fe762d7696266c0d9f87c0dbd48e41d9d0633b",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C01__EA.json": "14e444194a1a745bdd4d583b94c44822c7136fdf2591cdb7dd80ab4f2fa054b4",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C01__MA.json": "bc4c0d5adaf06636d75b84705af1dc731aa48e5a6bf72e7de8f2db180ac1b20f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C01__OA.json": "c02b978c54c1060236371e6548b1f733012d02e22b0abfd689ca3029a5c1191f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C02__AD.json": "6b7744b457c97dcdc0ad34f970dbb06aa9d73e5ddceb56114d1aa4d0fe6fe596",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C02__EA.json": "73df4b13b2ed28f50aa5984ae0c42f1e02c7fb5a51a3c3d4723977eb80bf8fd1",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C02__MA.json": "a7730adaf1df645890e1ea56970abeecba584798b4e7f41b5ce80d27287c1822",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C02__OA.json": "d6f4adfb21cd3d7acb4f77b600ebc94338f62ba43aa0b5b18166da6ae89228ca",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C03__AD.json": "d347ec727b5fa0475a8c40abf2133a4b34c95aaf8069f29d7ce45dc137f5bf9b",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C03__EA.json": "e86ecf420cbf31f95d2da98c6c0acefb015b02f30522ecb66de7d4c9e1923e0f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C03__MA.json": "2b3eb34aba627da85e7fbca5607b06e77737b11c27a580f0ee0ed5caadfa7e64",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C03__OA.json": "50eb11f3530d4edae24cecb8efbc3024daa72210d6fd23b6ab89904b6fb92bb1",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C04__AD.json": "6faa87ba82b988cf91b9951bce41f6da98decccdf15111aa01762795ae85eefc",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C04__EA.json": "bb06535ca0f33e3583f2b85af4f2f74ee1154915a6ea62178b0e4c9207e0fdbd",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C04__MA.json": "1fc5818169540afa46e48e852099889be44b1ebc3813f16ee7e3a375849421db",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C04__OA.json": "8fa4bfb54c720847d7dd15649ee1281a998766a104be8b50856e39ade915ec56",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C05__AD.json": "b0a540220a20e99e685bceb8d72da39d049c1586096f623299ad57588c55fec6",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C05__EA.json": "e889c015cbfde2b672cc9cf732f7ac02f9dd174af6ed45370a8c27616924e58a",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C05__MA.json": "adbad0299703bbc7a6968f99d5990d4b169a3abd83fe5f0fc3cd9f72ba4a3070",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C05__OA.json": "ae48082f000932dee5b33086248507a4c96792c0d048d0f35687642637346b8c",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C06__AD.json": "c42e3c4b75a885d87214ce3ce2c9a59023350274e5adb7edadf05a4dfe783533",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C06__EA.json": "0826209ac1c5c21edffea82d5483829fdc3090c0fa6d8262f29f7c06d32ebe56",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C06__MA.json": "e95323a36466db2392007202f81cc8001c4b7b7b4bcd00f420c8e6d0ad85b3b0",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C06__OA.json": "bceebceff3d93a7ff4b36f34acf115e3d169469abfe81a139d99309657dd857f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C07__AD.json": "d90c6798215876c0189c4a167275965ce9cec27ef70704d63ed0d20a10540a31",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C07__EA.json": "8a3c34abc21596587a598a5196f0ad237ea62fa2696ddf00f90f31ec57471fe9",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C07__MA.json": "c2840c4a5ad77b866568d1a4507aaddd70795c889a302d60fdd08fcea6d9e864",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C07__OA.json": "e00d9bc9853c7aaae036e95afb5e6041ac530127ad5397711bd38be403cfb446",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C08__AD.json": "35396f8aa9e5f3528e82d45b2801942a7f864e9f4753b8f7d8022cc53ce793d6",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C08__EA.json": "ddff1094934b70eb5002579fe0b8dbc740cec77239855d5cb280eebcbdefe3c0",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C08__MA.json": "f4998f7db55febf270ecf2e8ec7694145fc3b640a07872295d14752ff398d06e",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C08__OA.json": "1664930a83b03472dc7b88ee1fc321154baa507713077b9416aa5cbc4b736423",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C09__AD.json": "2b662ba26a3742f28e2ca9430d5f7f803c5f27c5cb2782a135e95937b7333940",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C09__EA.json": "e2709da39131e42d98395d6104ad6781d9dc09892cd30283e0c999f492d1382f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C09__MA.json": "5ce9de066f25630c870ed44967525382fc1afb78bfec1a6f01d97217f352a8c9",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C09__OA.json": "284373937f361b9a9cd7eae8d3261846bc63ab3effaccd9d867a83c0c30c01fe",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C10__AD.json": "5fb7b83d8e90e4fb6a410a5bfef59f81f4f86fee1c708a25eef2ae1fedcc1021",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C10__EA.json": "5e9cd5f200c8687b7d3fa7644e359a1d50e16942500e773d1a55f35ae8ead345",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C10__MA.json": "81a621ca45d9928257ae61192bbf1f6701c22c4a2c3c1a6c938b676a9a632b2d",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C10__OA.json": "99beed5324426eb6394a0d5416df3ca83055858d8d2de86ac83118b07e2fe840",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C11__AD.json": "ed22bb2f720b8f6db9caa19fb4dbd46169f26e9af2d7936ac1db55d820eef6ed",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C11__EA.json": "882a93d139f0cf0fe47658ea3b9d3cb70d1ab7a3f8fbb1239def53985c17b5f5",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C11__MA.json": "875f4b29a0392a067a4dae7028d91dc2bf03c82cac3a5fe2898c223cf73a252e",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C11__OA.json": "84d47e313c9e78813c070a4089bed7f81a0eaf4be91794b2d134df64a69aa5c7",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C12__AD.json": "d120b8278606e2631ddfc2b83ab87fbf46d3a2adb30f6a8a56aeb09760bc084c",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C12__EA.json": "5a2a0d8ec0750e1fb0901909897fb30b83017de7a3f1b045724b45932edff62b",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C12__MA.json": "f0d9022629de360365c42486768a543218307a1b9428395e7a931ca166f291a7",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C12__OA.json": "1417b0634a6a544270b4081c3efd1ebc061e5694817b4d2146be5a47f862a92d",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C13__AD.json": "08be1c8fbd03ed5e7c518e938c7e206a45b2ad93ac8e814d5aa6c9a3d1959bdc",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C13__EA.json": "466c414f558a8018a1096c03e18b89d0467172bb5f8b57ab6f47e68fc66a404e",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C13__MA.json": "95ad209ec6ad5cd2dda4811915ae8f26cfdcbbbead526d692c790123c98fb55f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C13__OA.json": "0bc8ba496246074e28ed24e4222da81fd4fc5439a7ba0682ca2910255ea06a7b",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C14__AD.json": "ad727597e5fb0737650d38b533d736b7b93cc16bf69f18ade504b014ab71689f",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C14__EA.json": "92e79113c87d81a3d7e4991158562a7b7b17bc1de221fa1b340322cc72bedecb",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C14__MA.json": "b4a95e8752ca967c09ce67c9a6c2c21df45c2c1d8196686e55f5b8d41d44c49e",
+    "research\\perturbations_and_benchmarks\\cells\\mean_log__C14__OA.json": "e40d1b23717d112a533a7d54ddddb58c94c5a95fe5eb1e4cc7ccaedacb8543c2",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C01__AD.json": "cdf31c5888762a3979fe2223edd4349c067eab0f2c879b97379be1eaa59b0d3b",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C01__EA.json": "00f20dc8d8117eb433a91683f6aa989c344ee6b884b17039885d02345ba344e7",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C01__MA.json": "49fb82a244be50916402385873ab2d59ce3672d856e8a778ebd57a3a0b4ad349",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C01__OA.json": "4fe94f65e9589d54d11bfaa10f96425a8c5c894d21853e8ecef8a27c4f50b892",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C02__AD.json": "0e168051f66a783e6423257f0c86fbbd43ca08d001c2395e55e5d2c55a6e88eb",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C02__EA.json": "0c5eacdfd7174c07ed966f272f90d0986c79fa1ec26b2ccc8ac76b4346ac68e7",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C02__MA.json": "1e56a860e00ca4efa5272ed9987c3666210638cb66f8c1043f0b0cf1c7295b2b",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C02__OA.json": "c12d6d9d5646d2c7bc303d97650eb0b79d0ff672c8a47e74e6f65b82f18bc8b9",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C03__AD.json": "1a38c618849f2fff76386e49668bb8cea73e532ac2b9f592d71f03f25ced599a",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C03__EA.json": "34bd88dd5afccf848caa1f1c15701f17b6106f08de2468c030167e796d13e71b",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C03__MA.json": "048ea7f529a24f06c815004de70f90ccdeee3fdc90f45e640776d7a79c21b531",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C03__OA.json": "2c807889b6b8375cb8052e16fb48199f3ae8dc118c9309b14465ccf5f7b61f0f",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C04__AD.json": "c2a99b6dae03efd74c7bbb214729340b70fb7f7be6f24465922fd12b10d964ae",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C04__EA.json": "3e5580e3b8cc93ca134aae72d147e3f9cd40be15d4403d402f3c4eafedb71237",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C04__MA.json": "a4110cfd869bc225f96da205e807ef40d6e197bcc39fab4786dbe6030268c883",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C04__OA.json": "e8fa161e320d90caf784a5f6d2a22f14c7f075ddcf991da1b45629e173f19cb7",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C05__AD.json": "39e04426eb43bcf7d71bd66b013d9b708de652094421edb5af4c8ec3887f6578",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C05__EA.json": "15f2adc07c1da9aeb65bee49aba88557a6d07738838fc323d9fe09d2ed872e06",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C05__MA.json": "62ef8efb4bdd14d2e196b73bcb3818d3591918bf3b1bfb580e8782d20605299a",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C05__OA.json": "47db2413daaa9968710dba0d92613eef496d8e5240ca995782c361e83abfc5f6",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C06__AD.json": "23fd7502930876c2af458a55585137e4fad233a0c2b800904df7aca6ff4fd8a4",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C06__EA.json": "7f84f9ea855555713d1ab498c9151ada2dcd6c760ec80098395b3716f89be111",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C06__MA.json": "12362611d48cb87768548114679b33ae77af223c472ea0fb16696fd6a5c895f5",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C06__OA.json": "c835e960cdae37ceabd0024f5174ad1f81cf6083656792b2e99d43893dba9b64",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C07__AD.json": "b909c911233a2b39e4150f67c7792efcd8ffc41ca083cad0161c09a412b1a564",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C07__EA.json": "47303ed9c62f8956bc62a25d2759e9b0eb94da12866869eeba5910a28d5178ac",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C07__MA.json": "fcc85832a698c8aa44ddf18ccf24358f9e3a4e76d8b32d8d60a1e4f4d9c5ae5c",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C07__OA.json": "5665a1343df24fc63c7b694c8e66aafda84a965dba35615d7bd81fae5ddb32da",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C08__AD.json": "2babe77662097fc4fced65896016c9ae41e6479b9389dc0529c08d488de0410a",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C08__EA.json": "1969193fab8c1880600650514958f20880ab320af0b9073fc1c2b04547015b6b",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C08__MA.json": "c2a972d8812bae3b6523d84abe32471adb4430db2932c69bb0ea3a2ac0286212",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C08__OA.json": "3e7bc7a3142ac093fd1f8aeb5c42b4df8408e33da4cd165aa9ecb9c1814d454b",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C09__AD.json": "e1b0737e3281cf72113c4e6db07459360b00e5d26f354244e206961603cf6505",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C09__EA.json": "5eebdd3d22858708855d70eae92956d337558e72642673bf9a779e49e5cc930b",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C09__MA.json": "625ee6408a45d0ae91a6d0b4d6a8630a390c82a860662916d70f62f4ca414b83",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C09__OA.json": "1090e7dc183ab99582424bf50445724da345197834c87b10907de696f0a8acb8",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C10__AD.json": "b51cb4a825f5d8057ca1b2fa0d264c62b5abaf21a31eaa12e03e78d6cb72ccb9",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C10__EA.json": "8a9460c1bb77d14e363a28b7e1edce0121f0b2ef741face2fe531e24222d2a98",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C10__MA.json": "dc74c3ed146050c19d292732e9e7e755aa91fc0f9f168ef1567d10b6a7091e9e",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C10__OA.json": "50a2cee63606a9a3c2dfca89c49315b51b6cb9a1449ad046ed8c311e85f4dc2c",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C11__AD.json": "496144349bbe9b20b48f622828516d03b99bbf696f8ba8129ec81a5ebaba2186",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C11__EA.json": "b24c9b8f77c454d72576dc406045e82a8d6a1fdaeeb86d36911edc5da47153c2",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C11__MA.json": "9fe08e873c7bcea8b4e3b889715c1737933a6483a181dba4600a19cdde601c26",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C11__OA.json": "d543a7e3096cf594b2af951bb6f61226bff2d8a9ca0dd2ea1ff00e534e9a8a9e",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C12__AD.json": "b04eba040a80396610c8055aef9271b44286b5fabb59cd50ccfbfc5fc054347f",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C12__EA.json": "29f3c782bc97ebbdd777938f26b54fe4500faf50fc5b9d6175184df268759e97",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C12__MA.json": "6171236d49230be313052085238f7d2cf57bf2c440a026fc04d2ce9816b113ea",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C12__OA.json": "0c60f030e9a443f1a8f6b0dbafa4bc5b6ce2b3c0cb94b19bd6c1336838fe03fc",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C13__AD.json": "b56d6c663d2e4cc083c992681042f4d8338cabefa63d1da93f5d56099a05922d",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C13__EA.json": "edeb0578596ace1c9d91a7c181771ed594068f582b1f23a19517aef161c8bb24",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C13__MA.json": "14675e8c090d4b30222d002675dc4a68449a65822b127a31697a78bdabc647ff",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C13__OA.json": "b87a7ed51b11482d89c17126f5234a09844538446cb3343fc7f4b3d41b524d4d",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C14__AD.json": "d9865f35779685c9565e0960522d61045185115f1ca348cc24efd28fb072aa34",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C14__EA.json": "cdce3a00f48f8c7dd609b48ec56b35d0262612e3e4314379c9006e8e4698ca77",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C14__MA.json": "542ad7e42df0e40abf4dd02e5b8061a8ba17a4a51e14d10ef4097857527bf9b4",
+    "research\\perturbations_and_benchmarks\\cells\\fold1025__C14__OA.json": "48e71a014ba12ab5654fa3f520cfc95ad7bacb0304bf8b2d99924c2bfe525e9d"
+  },
+  "seconds": 1.5147225856781006,
+  "scope": "Exact descriptive envelopes of shared-animal outer deletion, complete Cartesian cross-age contrasts; fixed module membership. Not confidence intervals, independent trials or selection-adjusted tests.",
+  "script_sha256": "734fcf9abf7a4f76cca9e351c87e7f550a9768a2defd82c8afdd59c02e87e8fc"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "animals": 61,
+  "regional_samples": 610,
+  "feature_records": 1547,
+  "modules": 14,
+  "module_signals": 8540,
+  "source_graphs": 854,
+  "module_age_conditions": 56,
+  "maximum_module_sum_relative_error_from_CSV": 1.5401927678636864e-15,
+  "primary_mean_edge_summaries_match": true,
+  "module_composition_counts_match": true
+}

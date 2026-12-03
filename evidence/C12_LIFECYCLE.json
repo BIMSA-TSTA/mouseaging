@@ -1,0 +1,3013 @@
+{
+  "status": "passed",
+  "coefficient_field": "F2",
+  "source_order": [
+    "EA_F2",
+    "EA_F3",
+    "EA_F4",
+    "EA_F5",
+    "EA_F6",
+    "EA_F7",
+    "EA_F8",
+    "EA_M1",
+    "EA_M2",
+    "EA_M3",
+    "EA_M4",
+    "EA_M5",
+    "EA_M6",
+    "EA_M7",
+    "EA_M8"
+  ],
+  "filtration_profile": [
+    {
+      "t": "0/15",
+      "edges": 2,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "1/15",
+      "edges": 2,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "2/15",
+      "edges": 2,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "3/15",
+      "edges": 4,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "4/15",
+      "edges": 4,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "5/15",
+      "edges": 4,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "6/15",
+      "edges": 4,
+      "Z1": 1,
+      "B1": 1,
+      "H1": 0
+    },
+    {
+      "t": "7/15",
+      "edges": 5,
+      "Z1": 2,
+      "B1": 2,
+      "H1": 0
+    },
+    {
+      "t": "8/15",
+      "edges": 5,
+      "Z1": 2,
+      "B1": 2,
+      "H1": 0
+    },
+    {
+      "t": "9/15",
+      "edges": 6,
+      "Z1": 2,
+      "B1": 2,
+      "H1": 0
+    },
+    {
+      "t": "10/15",
+      "edges": 7,
+      "Z1": 2,
+      "B1": 2,
+      "H1": 0
+    },
+    {
+      "t": "11/15",
+      "edges": 9,
+      "Z1": 3,
+      "B1": 3,
+      "H1": 0
+    },
+    {
+      "t": "12/15",
+      "edges": 13,
+      "Z1": 5,
+      "B1": 4,
+      "H1": 1
+    },
+    {
+      "t": "13/15",
+      "edges": 15,
+      "Z1": 6,
+      "B1": 5,
+      "H1": 1
+    },
+    {
+      "t": "14/15",
+      "edges": 59,
+      "Z1": 50,
+      "B1": 50,
+      "H1": 0
+    },
+    {
+      "t": "15/15",
+      "edges": 59,
+      "Z1": 50,
+      "B1": 50,
+      "H1": 0
+    }
+  ],
+  "reference_cycle": {
+    "hex": "0x500000000000082082",
+    "edges": [
+      "CT->HC",
+      "CT->MD",
+      "OB->TL",
+      "HC->OB",
+      "PO->TL",
+      "PO->MD"
+    ]
+  },
+  "birth": "4/5",
+  "death": "14/15",
+  "region_results": [
+    {
+      "region_names": [
+        "CT",
+        "OB",
+        "HC",
+        "HT",
+        "BG",
+        "TL",
+        "MB",
+        "PO",
+        "MD",
+        "CB"
+      ],
+      "region_mask": 1023,
+      "tested_coalitions": 121,
+      "all_coalitions": [
+        {
+          "source_labels": [],
+          "coalition_mask": 0,
+          "Q_birth": "0x0",
+          "Q_death": "0x0",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2"
+          ],
+          "coalition_mask": 1,
+          "Q_birth": "0x40002",
+          "Q_death": "0x40002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3"
+          ],
+          "coalition_mask": 2,
+          "Q_birth": "0x40002",
+          "Q_death": "0x40002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4"
+          ],
+          "coalition_mask": 4,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5"
+          ],
+          "coalition_mask": 8,
+          "Q_birth": "0x1500040010000042082",
+          "Q_death": "0x1500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6"
+          ],
+          "coalition_mask": 16,
+          "Q_birth": "0x814000400000000c0002",
+          "Q_death": "0x814000400000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7"
+          ],
+          "coalition_mask": 32,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8"
+          ],
+          "coalition_mask": 64,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1"
+          ],
+          "coalition_mask": 128,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2"
+          ],
+          "coalition_mask": 256,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201400000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3"
+          ],
+          "coalition_mask": 512,
+          "Q_birth": "0x201500000010000042002",
+          "Q_death": "0x201500000010000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4"
+          ],
+          "coalition_mask": 1024,
+          "Q_birth": "0x400100010000040082",
+          "Q_death": "0x400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5"
+          ],
+          "coalition_mask": 2048,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M6"
+          ],
+          "coalition_mask": 4096,
+          "Q_birth": "0x201400100000000040002",
+          "Q_death": "0x201400100000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M7"
+          ],
+          "coalition_mask": 8192,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M8"
+          ],
+          "coalition_mask": 16384,
+          "Q_birth": "0x201000000000000040082",
+          "Q_death": "0x201008000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F3"
+          ],
+          "coalition_mask": 3,
+          "Q_birth": "0x40002",
+          "Q_death": "0x40002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F4"
+          ],
+          "coalition_mask": 5,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F5"
+          ],
+          "coalition_mask": 9,
+          "Q_birth": "0x1500040010000042082",
+          "Q_death": "0x1500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F6"
+          ],
+          "coalition_mask": 17,
+          "Q_birth": "0x814000400000000c0002",
+          "Q_death": "0x814000400000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F7"
+          ],
+          "coalition_mask": 33,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F8"
+          ],
+          "coalition_mask": 65,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M1"
+          ],
+          "coalition_mask": 129,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M2"
+          ],
+          "coalition_mask": 257,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201400000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M3"
+          ],
+          "coalition_mask": 513,
+          "Q_birth": "0x201500000010000042002",
+          "Q_death": "0x201500000010000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M4"
+          ],
+          "coalition_mask": 1025,
+          "Q_birth": "0x400100010000040082",
+          "Q_death": "0x400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M5"
+          ],
+          "coalition_mask": 2049,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M6"
+          ],
+          "coalition_mask": 4097,
+          "Q_birth": "0x201400100000000040002",
+          "Q_death": "0x201400100000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M7"
+          ],
+          "coalition_mask": 8193,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M8"
+          ],
+          "coalition_mask": 16385,
+          "Q_birth": "0x201000000000000040082",
+          "Q_death": "0x201008000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F4"
+          ],
+          "coalition_mask": 6,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F5"
+          ],
+          "coalition_mask": 10,
+          "Q_birth": "0x1500040010000042082",
+          "Q_death": "0x1500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F6"
+          ],
+          "coalition_mask": 18,
+          "Q_birth": "0x814000400000000c0002",
+          "Q_death": "0x814000400000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F7"
+          ],
+          "coalition_mask": 34,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F8"
+          ],
+          "coalition_mask": 66,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M1"
+          ],
+          "coalition_mask": 130,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M2"
+          ],
+          "coalition_mask": 258,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201400000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M3"
+          ],
+          "coalition_mask": 514,
+          "Q_birth": "0x201500000010000042002",
+          "Q_death": "0x201500000010000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M4"
+          ],
+          "coalition_mask": 1026,
+          "Q_birth": "0x400100010000040082",
+          "Q_death": "0x400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M5"
+          ],
+          "coalition_mask": 2050,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M6"
+          ],
+          "coalition_mask": 4098,
+          "Q_birth": "0x201400100000000040002",
+          "Q_death": "0x201400100000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M7"
+          ],
+          "coalition_mask": 8194,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M8"
+          ],
+          "coalition_mask": 16386,
+          "Q_birth": "0x201000000000000040082",
+          "Q_death": "0x201008000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F5"
+          ],
+          "coalition_mask": 12,
+          "Q_birth": "0x2815001400100000c2082",
+          "Q_death": "0x38fc3f3f1fc516f1f8fe7e3",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F6"
+          ],
+          "coalition_mask": 20,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F7"
+          ],
+          "coalition_mask": 36,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F8"
+          ],
+          "coalition_mask": 68,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M1"
+          ],
+          "coalition_mask": 132,
+          "Q_birth": "0x2815001400100000c0082",
+          "Q_death": "0x38fc3f3f1fc516f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M2"
+          ],
+          "coalition_mask": 260,
+          "Q_birth": "0x2814001400100000c2082",
+          "Q_death": "0x38fc3e3f1fc516f1f8fe7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M3"
+          ],
+          "coalition_mask": 516,
+          "Q_birth": "0x2815001400100000c2082",
+          "Q_death": "0x38fc3f3f1fc516f1f8fe7e3",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M4"
+          ],
+          "coalition_mask": 1028,
+          "Q_birth": "0x2814001400100000c0082",
+          "Q_death": "0x38fc3e3f1fc516f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M5"
+          ],
+          "coalition_mask": 2052,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M6"
+          ],
+          "coalition_mask": 4100,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M7"
+          ],
+          "coalition_mask": 8196,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc506f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M8"
+          ],
+          "coalition_mask": 16388,
+          "Q_birth": "0x2814001400000000c0082",
+          "Q_death": "0x38fc3e3f1fc706f1f8fc7e3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F6"
+          ],
+          "coalition_mask": 24,
+          "Q_birth": "0x815000400100000c2082",
+          "Q_death": "0x815000400100000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F7"
+          ],
+          "coalition_mask": 40,
+          "Q_birth": "0x81500040010000042082",
+          "Q_death": "0x81500040010200042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F8"
+          ],
+          "coalition_mask": 72,
+          "Q_birth": "0x1500040010000042082",
+          "Q_death": "0x1500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M1"
+          ],
+          "coalition_mask": 136,
+          "Q_birth": "0x2815000400100000c2082",
+          "Q_death": "0x2815000400100000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M2"
+          ],
+          "coalition_mask": 264,
+          "Q_birth": "0x201500040010000042082",
+          "Q_death": "0x201500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M3"
+          ],
+          "coalition_mask": 520,
+          "Q_birth": "0x201500040010000042082",
+          "Q_death": "0x201500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M4"
+          ],
+          "coalition_mask": 1032,
+          "Q_birth": "0x1500140010000042082",
+          "Q_death": "0x1500140010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M5"
+          ],
+          "coalition_mask": 2056,
+          "Q_birth": "0x1500040010000042082",
+          "Q_death": "0x1500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M6"
+          ],
+          "coalition_mask": 4104,
+          "Q_birth": "0x201500140010000042082",
+          "Q_death": "0x201500140010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M7"
+          ],
+          "coalition_mask": 8200,
+          "Q_birth": "0x1500040010000042082",
+          "Q_death": "0x1500040010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M8"
+          ],
+          "coalition_mask": 16392,
+          "Q_birth": "0x201500040010000042082",
+          "Q_death": "0x201508040210000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_F7"
+          ],
+          "coalition_mask": 48,
+          "Q_birth": "0x814000400000000c0082",
+          "Q_death": "0x814000400002000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_F8"
+          ],
+          "coalition_mask": 80,
+          "Q_birth": "0x814000400000000c0082",
+          "Q_death": "0x814000400000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M1"
+          ],
+          "coalition_mask": 144,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M2"
+          ],
+          "coalition_mask": 272,
+          "Q_birth": "0x2814000400100000c2082",
+          "Q_death": "0x2814000400100000c2082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M3"
+          ],
+          "coalition_mask": 528,
+          "Q_birth": "0x2815000400100000c2002",
+          "Q_death": "0x2815000400100000c2002",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M4"
+          ],
+          "coalition_mask": 1040,
+          "Q_birth": "0x814001400100000c0082",
+          "Q_death": "0x814001400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M5"
+          ],
+          "coalition_mask": 2064,
+          "Q_birth": "0x814000400000000c0002",
+          "Q_death": "0x814000400000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M6"
+          ],
+          "coalition_mask": 4112,
+          "Q_birth": "0x2814001400000000c0002",
+          "Q_death": "0x2814001400000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M7"
+          ],
+          "coalition_mask": 8208,
+          "Q_birth": "0x814000400000000c0002",
+          "Q_death": "0x814000400000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M8"
+          ],
+          "coalition_mask": 16400,
+          "Q_birth": "0x2814000400000000c0082",
+          "Q_death": "0x2814080402000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_F8"
+          ],
+          "coalition_mask": 96,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M1"
+          ],
+          "coalition_mask": 160,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400102000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M2"
+          ],
+          "coalition_mask": 288,
+          "Q_birth": "0x281400000010000042082",
+          "Q_death": "0x281400000010200042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M3"
+          ],
+          "coalition_mask": 544,
+          "Q_birth": "0x281500000010000042082",
+          "Q_death": "0x281500000010200042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M4"
+          ],
+          "coalition_mask": 1056,
+          "Q_birth": "0x81400100010000040082",
+          "Q_death": "0x81400100010200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M5"
+          ],
+          "coalition_mask": 2080,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M6"
+          ],
+          "coalition_mask": 4128,
+          "Q_birth": "0x281400100000000040082",
+          "Q_death": "0x281400100000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M7"
+          ],
+          "coalition_mask": 8224,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M8"
+          ],
+          "coalition_mask": 16416,
+          "Q_birth": "0x281400000000000040082",
+          "Q_death": "0x281408000200200040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M1"
+          ],
+          "coalition_mask": 192,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M2"
+          ],
+          "coalition_mask": 320,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201400000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M3"
+          ],
+          "coalition_mask": 576,
+          "Q_birth": "0x201500000010000042082",
+          "Q_death": "0x201500000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M4"
+          ],
+          "coalition_mask": 1088,
+          "Q_birth": "0x1400100010000040082",
+          "Q_death": "0x1400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M5"
+          ],
+          "coalition_mask": 2112,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M6"
+          ],
+          "coalition_mask": 4160,
+          "Q_birth": "0x201400100000000040082",
+          "Q_death": "0x201400100000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M7"
+          ],
+          "coalition_mask": 8256,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M8"
+          ],
+          "coalition_mask": 16448,
+          "Q_birth": "0x201400000000000040082",
+          "Q_death": "0x201408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M2"
+          ],
+          "coalition_mask": 384,
+          "Q_birth": "0x2815000400100000c2082",
+          "Q_death": "0x2815000400100000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M3"
+          ],
+          "coalition_mask": 640,
+          "Q_birth": "0x2815000400100000c2082",
+          "Q_death": "0x2815000400100000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M4"
+          ],
+          "coalition_mask": 1152,
+          "Q_birth": "0x2815001400100000c0082",
+          "Q_death": "0x2815001400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M5"
+          ],
+          "coalition_mask": 2176,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M6"
+          ],
+          "coalition_mask": 4224,
+          "Q_birth": "0x2815001400100000c0082",
+          "Q_death": "0x2815001400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M7"
+          ],
+          "coalition_mask": 8320,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815000400100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M8"
+          ],
+          "coalition_mask": 16512,
+          "Q_birth": "0x2815000400100000c0082",
+          "Q_death": "0x2815080402100000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M3"
+          ],
+          "coalition_mask": 768,
+          "Q_birth": "0x201500000010000042082",
+          "Q_death": "0x201500000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M4"
+          ],
+          "coalition_mask": 1280,
+          "Q_birth": "0x201400100010000042082",
+          "Q_death": "0x201400100010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M5"
+          ],
+          "coalition_mask": 2304,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201400000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M6"
+          ],
+          "coalition_mask": 4352,
+          "Q_birth": "0x201400100010000042082",
+          "Q_death": "0x201400100010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M7"
+          ],
+          "coalition_mask": 8448,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201400000010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M8"
+          ],
+          "coalition_mask": 16640,
+          "Q_birth": "0x201400000010000042082",
+          "Q_death": "0x201408000210000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M4"
+          ],
+          "coalition_mask": 1536,
+          "Q_birth": "0x201500100010000042082",
+          "Q_death": "0x201500100010000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M5"
+          ],
+          "coalition_mask": 2560,
+          "Q_birth": "0x201500000010000042002",
+          "Q_death": "0x201500000010000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M6"
+          ],
+          "coalition_mask": 4608,
+          "Q_birth": "0x201500100010000042002",
+          "Q_death": "0x201500100010000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M7"
+          ],
+          "coalition_mask": 8704,
+          "Q_birth": "0x201500000010000042002",
+          "Q_death": "0x201500000010000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M8"
+          ],
+          "coalition_mask": 16896,
+          "Q_birth": "0x201500000010000042082",
+          "Q_death": "0x201508000210000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M5"
+          ],
+          "coalition_mask": 3072,
+          "Q_birth": "0x1400100010000040082",
+          "Q_death": "0x1400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M6"
+          ],
+          "coalition_mask": 5120,
+          "Q_birth": "0x201400100010000040082",
+          "Q_death": "0x201400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M7"
+          ],
+          "coalition_mask": 9216,
+          "Q_birth": "0x1400100010000040082",
+          "Q_death": "0x1400100010000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M8"
+          ],
+          "coalition_mask": 17408,
+          "Q_birth": "0x201400100010000040082",
+          "Q_death": "0x201408100210000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5",
+            "EA_M6"
+          ],
+          "coalition_mask": 6144,
+          "Q_birth": "0x201400100000000040002",
+          "Q_death": "0x201400100000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5",
+            "EA_M7"
+          ],
+          "coalition_mask": 10240,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5",
+            "EA_M8"
+          ],
+          "coalition_mask": 18432,
+          "Q_birth": "0x201400000000000040082",
+          "Q_death": "0x201408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M6",
+            "EA_M7"
+          ],
+          "coalition_mask": 12288,
+          "Q_birth": "0x201400100000000040002",
+          "Q_death": "0x201400100000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M6",
+            "EA_M8"
+          ],
+          "coalition_mask": 20480,
+          "Q_birth": "0x201400100000000040082",
+          "Q_death": "0x201408100200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M7",
+            "EA_M8"
+          ],
+          "coalition_mask": 24576,
+          "Q_birth": "0x201400000000000040082",
+          "Q_death": "0x201408000200000040082",
+          "birth_feasible": false
+        }
+      ],
+      "birth_feasible_pairs": [
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F5"
+          ],
+          "coalition_mask": 12,
+          "Q_birth": "0x2815001400100000c2082",
+          "Q_death": "0x38fc3f3f1fc516f1f8fe7e3",
+          "birth_feasible": true,
+          "birth_representative_count": 16,
+          "dim_K_birth": 0,
+          "dim_K_death": 0,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 0,
+          "death_residue_nonzero": false,
+          "dim_Z_birth": 5,
+          "dim_B_birth": 4,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 49,
+          "dim_B_death": 49,
+          "dim_H1_death": 0,
+          "dim_Bambient_birth_intersection_ZQbirth": 4,
+          "source_internal_death_filling_paths": [
+            [
+              "CT",
+              "HC",
+              "MD"
+            ],
+            [
+              "OB",
+              "TL",
+              "MD"
+            ],
+            [
+              "HC",
+              "OB",
+              "MD"
+            ],
+            [
+              "PO",
+              "TL",
+              "MD"
+            ]
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M3"
+          ],
+          "coalition_mask": 516,
+          "Q_birth": "0x2815001400100000c2082",
+          "Q_death": "0x38fc3f3f1fc516f1f8fe7e3",
+          "birth_feasible": true,
+          "birth_representative_count": 16,
+          "dim_K_birth": 0,
+          "dim_K_death": 0,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 0,
+          "death_residue_nonzero": false,
+          "dim_Z_birth": 5,
+          "dim_B_birth": 4,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 49,
+          "dim_B_death": 49,
+          "dim_H1_death": 0,
+          "dim_Bambient_birth_intersection_ZQbirth": 4,
+          "source_internal_death_filling_paths": [
+            [
+              "CT",
+              "HC",
+              "MD"
+            ],
+            [
+              "OB",
+              "TL",
+              "MD"
+            ],
+            [
+              "HC",
+              "OB",
+              "MD"
+            ],
+            [
+              "PO",
+              "TL",
+              "MD"
+            ]
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F6"
+          ],
+          "coalition_mask": 24,
+          "Q_birth": "0x815000400100000c2082",
+          "Q_death": "0x815000400100000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M1"
+          ],
+          "coalition_mask": 136,
+          "Q_birth": "0x2815000400100000c2082",
+          "Q_death": "0x2815000400100000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M3"
+          ],
+          "coalition_mask": 528,
+          "Q_birth": "0x2815000400100000c2002",
+          "Q_death": "0x2815000400100000c2002",
+          "birth_feasible": true,
+          "birth_representative_count": 4,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 3,
+          "dim_B_birth": 2,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 3,
+          "dim_B_death": 2,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 2,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M2"
+          ],
+          "coalition_mask": 384,
+          "Q_birth": "0x2815000400100000c2082",
+          "Q_death": "0x2815000400100000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M3"
+          ],
+          "coalition_mask": 640,
+          "Q_birth": "0x2815000400100000c2082",
+          "Q_death": "0x2815000400100000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        }
+      ]
+    },
+    {
+      "region_names": [
+        "CT",
+        "OB",
+        "HC",
+        "TL",
+        "PO",
+        "MD"
+      ],
+      "region_mask": 423,
+      "tested_coalitions": 121,
+      "all_coalitions": [
+        {
+          "source_labels": [],
+          "coalition_mask": 0,
+          "Q_birth": "0x0",
+          "Q_death": "0x0",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2"
+          ],
+          "coalition_mask": 1,
+          "Q_birth": "0x40002",
+          "Q_death": "0x40002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3"
+          ],
+          "coalition_mask": 2,
+          "Q_birth": "0x40002",
+          "Q_death": "0x40002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4"
+          ],
+          "coalition_mask": 4,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5"
+          ],
+          "coalition_mask": 8,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6"
+          ],
+          "coalition_mask": 16,
+          "Q_birth": "0x814000000000000c0002",
+          "Q_death": "0x814000000000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7"
+          ],
+          "coalition_mask": 32,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8"
+          ],
+          "coalition_mask": 64,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1"
+          ],
+          "coalition_mask": 128,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2"
+          ],
+          "coalition_mask": 256,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3"
+          ],
+          "coalition_mask": 512,
+          "Q_birth": "0x1500000000000042002",
+          "Q_death": "0x1500000000000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4"
+          ],
+          "coalition_mask": 1024,
+          "Q_birth": "0x400000000000040082",
+          "Q_death": "0x400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5"
+          ],
+          "coalition_mask": 2048,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M6"
+          ],
+          "coalition_mask": 4096,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M7"
+          ],
+          "coalition_mask": 8192,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M8"
+          ],
+          "coalition_mask": 16384,
+          "Q_birth": "0x1000000000000040082",
+          "Q_death": "0x1008000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F3"
+          ],
+          "coalition_mask": 3,
+          "Q_birth": "0x40002",
+          "Q_death": "0x40002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F4"
+          ],
+          "coalition_mask": 5,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F5"
+          ],
+          "coalition_mask": 9,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F6"
+          ],
+          "coalition_mask": 17,
+          "Q_birth": "0x814000000000000c0002",
+          "Q_death": "0x814000000000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F7"
+          ],
+          "coalition_mask": 33,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_F8"
+          ],
+          "coalition_mask": 65,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M1"
+          ],
+          "coalition_mask": 129,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M2"
+          ],
+          "coalition_mask": 257,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M3"
+          ],
+          "coalition_mask": 513,
+          "Q_birth": "0x1500000000000042002",
+          "Q_death": "0x1500000000000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M4"
+          ],
+          "coalition_mask": 1025,
+          "Q_birth": "0x400000000000040082",
+          "Q_death": "0x400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M5"
+          ],
+          "coalition_mask": 2049,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M6"
+          ],
+          "coalition_mask": 4097,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M7"
+          ],
+          "coalition_mask": 8193,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F2",
+            "EA_M8"
+          ],
+          "coalition_mask": 16385,
+          "Q_birth": "0x1000000000000040082",
+          "Q_death": "0x1008000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F4"
+          ],
+          "coalition_mask": 6,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F5"
+          ],
+          "coalition_mask": 10,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F6"
+          ],
+          "coalition_mask": 18,
+          "Q_birth": "0x814000000000000c0002",
+          "Q_death": "0x814000000000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F7"
+          ],
+          "coalition_mask": 34,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_F8"
+          ],
+          "coalition_mask": 66,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M1"
+          ],
+          "coalition_mask": 130,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M2"
+          ],
+          "coalition_mask": 258,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M3"
+          ],
+          "coalition_mask": 514,
+          "Q_birth": "0x1500000000000042002",
+          "Q_death": "0x1500000000000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M4"
+          ],
+          "coalition_mask": 1026,
+          "Q_birth": "0x400000000000040082",
+          "Q_death": "0x400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M5"
+          ],
+          "coalition_mask": 2050,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M6"
+          ],
+          "coalition_mask": 4098,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M7"
+          ],
+          "coalition_mask": 8194,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F3",
+            "EA_M8"
+          ],
+          "coalition_mask": 16386,
+          "Q_birth": "0x1000000000000040082",
+          "Q_death": "0x1008000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F5"
+          ],
+          "coalition_mask": 12,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x835380184000030da6c3",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F6"
+          ],
+          "coalition_mask": 20,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F7"
+          ],
+          "coalition_mask": 36,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F8"
+          ],
+          "coalition_mask": 68,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M1"
+          ],
+          "coalition_mask": 132,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x835380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M2"
+          ],
+          "coalition_mask": 260,
+          "Q_birth": "0x814000000000000c2082",
+          "Q_death": "0x834380184000030da6c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M3"
+          ],
+          "coalition_mask": 516,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x835380184000030da6c3",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M4"
+          ],
+          "coalition_mask": 1028,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M5"
+          ],
+          "coalition_mask": 2052,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M6"
+          ],
+          "coalition_mask": 4100,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M7"
+          ],
+          "coalition_mask": 8196,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380184000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M8"
+          ],
+          "coalition_mask": 16388,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x834380186000030d86c3",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F6"
+          ],
+          "coalition_mask": 24,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F7"
+          ],
+          "coalition_mask": 40,
+          "Q_birth": "0x81500000000000042082",
+          "Q_death": "0x81500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F8"
+          ],
+          "coalition_mask": 72,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M1"
+          ],
+          "coalition_mask": 136,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M2"
+          ],
+          "coalition_mask": 264,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M3"
+          ],
+          "coalition_mask": 520,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M4"
+          ],
+          "coalition_mask": 1032,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M5"
+          ],
+          "coalition_mask": 2056,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M6"
+          ],
+          "coalition_mask": 4104,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M7"
+          ],
+          "coalition_mask": 8200,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M8"
+          ],
+          "coalition_mask": 16392,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1508000200000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_F7"
+          ],
+          "coalition_mask": 48,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x814000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_F8"
+          ],
+          "coalition_mask": 80,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x814000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M1"
+          ],
+          "coalition_mask": 144,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M2"
+          ],
+          "coalition_mask": 272,
+          "Q_birth": "0x814000000000000c2082",
+          "Q_death": "0x814000000000000c2082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M3"
+          ],
+          "coalition_mask": 528,
+          "Q_birth": "0x815000000000000c2002",
+          "Q_death": "0x815000000000000c2002",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M4"
+          ],
+          "coalition_mask": 1040,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x814000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M5"
+          ],
+          "coalition_mask": 2064,
+          "Q_birth": "0x814000000000000c0002",
+          "Q_death": "0x814000000000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M6"
+          ],
+          "coalition_mask": 4112,
+          "Q_birth": "0x814000000000000c0002",
+          "Q_death": "0x814000000000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M7"
+          ],
+          "coalition_mask": 8208,
+          "Q_birth": "0x814000000000000c0002",
+          "Q_death": "0x814000000000000c0002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M8"
+          ],
+          "coalition_mask": 16400,
+          "Q_birth": "0x814000000000000c0082",
+          "Q_death": "0x814080002000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_F8"
+          ],
+          "coalition_mask": 96,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M1"
+          ],
+          "coalition_mask": 160,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M2"
+          ],
+          "coalition_mask": 288,
+          "Q_birth": "0x81400000000000042082",
+          "Q_death": "0x81400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M3"
+          ],
+          "coalition_mask": 544,
+          "Q_birth": "0x81500000000000042082",
+          "Q_death": "0x81500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M4"
+          ],
+          "coalition_mask": 1056,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M5"
+          ],
+          "coalition_mask": 2080,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M6"
+          ],
+          "coalition_mask": 4128,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M7"
+          ],
+          "coalition_mask": 8224,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F7",
+            "EA_M8"
+          ],
+          "coalition_mask": 16416,
+          "Q_birth": "0x81400000000000040082",
+          "Q_death": "0x81408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M1"
+          ],
+          "coalition_mask": 192,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M2"
+          ],
+          "coalition_mask": 320,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M3"
+          ],
+          "coalition_mask": 576,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M4"
+          ],
+          "coalition_mask": 1088,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M5"
+          ],
+          "coalition_mask": 2112,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M6"
+          ],
+          "coalition_mask": 4160,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M7"
+          ],
+          "coalition_mask": 8256,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_F8",
+            "EA_M8"
+          ],
+          "coalition_mask": 16448,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M2"
+          ],
+          "coalition_mask": 384,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M3"
+          ],
+          "coalition_mask": 640,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M4"
+          ],
+          "coalition_mask": 1152,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M5"
+          ],
+          "coalition_mask": 2176,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M6"
+          ],
+          "coalition_mask": 4224,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M7"
+          ],
+          "coalition_mask": 8320,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815000000000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M8"
+          ],
+          "coalition_mask": 16512,
+          "Q_birth": "0x815000000000000c0082",
+          "Q_death": "0x815080002000000c0082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M3"
+          ],
+          "coalition_mask": 768,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M4"
+          ],
+          "coalition_mask": 1280,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M5"
+          ],
+          "coalition_mask": 2304,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M6"
+          ],
+          "coalition_mask": 4352,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M7"
+          ],
+          "coalition_mask": 8448,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1400000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M2",
+            "EA_M8"
+          ],
+          "coalition_mask": 16640,
+          "Q_birth": "0x1400000000000042082",
+          "Q_death": "0x1408000200000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M4"
+          ],
+          "coalition_mask": 1536,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1500000000000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M5"
+          ],
+          "coalition_mask": 2560,
+          "Q_birth": "0x1500000000000042002",
+          "Q_death": "0x1500000000000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M6"
+          ],
+          "coalition_mask": 4608,
+          "Q_birth": "0x1500000000000042002",
+          "Q_death": "0x1500000000000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M7"
+          ],
+          "coalition_mask": 8704,
+          "Q_birth": "0x1500000000000042002",
+          "Q_death": "0x1500000000000042002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M3",
+            "EA_M8"
+          ],
+          "coalition_mask": 16896,
+          "Q_birth": "0x1500000000000042082",
+          "Q_death": "0x1508000200000042082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M5"
+          ],
+          "coalition_mask": 3072,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M6"
+          ],
+          "coalition_mask": 5120,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M7"
+          ],
+          "coalition_mask": 9216,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1400000000000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M4",
+            "EA_M8"
+          ],
+          "coalition_mask": 17408,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5",
+            "EA_M6"
+          ],
+          "coalition_mask": 6144,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5",
+            "EA_M7"
+          ],
+          "coalition_mask": 10240,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M5",
+            "EA_M8"
+          ],
+          "coalition_mask": 18432,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M6",
+            "EA_M7"
+          ],
+          "coalition_mask": 12288,
+          "Q_birth": "0x1400000000000040002",
+          "Q_death": "0x1400000000000040002",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M6",
+            "EA_M8"
+          ],
+          "coalition_mask": 20480,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1408000200000040082",
+          "birth_feasible": false
+        },
+        {
+          "source_labels": [
+            "EA_M7",
+            "EA_M8"
+          ],
+          "coalition_mask": 24576,
+          "Q_birth": "0x1400000000000040082",
+          "Q_death": "0x1408000200000040082",
+          "birth_feasible": false
+        }
+      ],
+      "birth_feasible_pairs": [
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_F5"
+          ],
+          "coalition_mask": 12,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x835380184000030da6c3",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 0,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 0,
+          "death_residue_nonzero": false,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 19,
+          "dim_B_death": 19,
+          "dim_H1_death": 0,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "source_internal_death_filling_paths": [
+            [
+              "CT",
+              "HC",
+              "MD"
+            ],
+            [
+              "OB",
+              "TL",
+              "MD"
+            ],
+            [
+              "HC",
+              "OB",
+              "MD"
+            ],
+            [
+              "PO",
+              "TL",
+              "MD"
+            ]
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F4",
+            "EA_M3"
+          ],
+          "coalition_mask": 516,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x835380184000030da6c3",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 0,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 0,
+          "death_residue_nonzero": false,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 19,
+          "dim_B_death": 19,
+          "dim_H1_death": 0,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "source_internal_death_filling_paths": [
+            [
+              "CT",
+              "HC",
+              "MD"
+            ],
+            [
+              "OB",
+              "TL",
+              "MD"
+            ],
+            [
+              "HC",
+              "OB",
+              "MD"
+            ],
+            [
+              "PO",
+              "TL",
+              "MD"
+            ]
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_F6"
+          ],
+          "coalition_mask": 24,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F5",
+            "EA_M1"
+          ],
+          "coalition_mask": 136,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_F6",
+            "EA_M3"
+          ],
+          "coalition_mask": 528,
+          "Q_birth": "0x815000000000000c2002",
+          "Q_death": "0x815000000000000c2002",
+          "birth_feasible": true,
+          "birth_representative_count": 4,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 3,
+          "dim_B_birth": 2,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 3,
+          "dim_B_death": 2,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 2,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M2"
+          ],
+          "coalition_mask": 384,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        },
+        {
+          "source_labels": [
+            "EA_M1",
+            "EA_M3"
+          ],
+          "coalition_mask": 640,
+          "Q_birth": "0x815000000000000c2082",
+          "Q_death": "0x815000000000000c2082",
+          "birth_feasible": true,
+          "birth_representative_count": 8,
+          "dim_K_birth": 0,
+          "dim_K_death": 1,
+          "dim_image_Kbirth_at_death": 0,
+          "dim_death_obstruction_quotient": 1,
+          "death_residue_nonzero": true,
+          "dim_Z_birth": 4,
+          "dim_B_birth": 3,
+          "dim_H1_birth": 1,
+          "dim_Z_death": 4,
+          "dim_B_death": 3,
+          "dim_H1_death": 1,
+          "dim_Bambient_birth_intersection_ZQbirth": 3,
+          "separating_cochain_edges": [
+            "OB->TL"
+          ]
+        }
+      ]
+    }
+  ],
+  "external_claims_compared": 238,
+  "scope": "All 121 coalitions of sizes 0, 1, 2, for exactly all regions and C1. No claim of complete larger-coalition or other-region classification.",
+  "time_interpretation": "Support-threshold filtration, not longitudinal animal time."
+}
