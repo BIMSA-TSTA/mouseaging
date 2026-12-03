@@ -1,0 +1,5063 @@
+[
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [],
+    "candidate_count": 2,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "b",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 16,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "joint": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "class": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "core": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "a",
+                "b"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [],
+    "candidate_count": 2,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "b",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "b",
+        "c"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 16,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "joint": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "class": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "core": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "b",
+                "c"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [],
+    "candidate_count": 2,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 1,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "b",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 4,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 2,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 8,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "joint": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "class": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      },
+      "core": {
+        "successful_candidates": 4,
+        "lexicographic_cost": [
+          0,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              0,
+              1
+            ],
+            "count": 1
+          },
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 2
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "equal_edit_cost": 1
+      }
+    }
+  },
+  {
+    "missing": [
+      [
+        "c",
+        "a"
+      ]
+    ],
+    "added_receiver_edges": [
+      [
+        "a",
+        "sink"
+      ],
+      [
+        "b",
+        "sink"
+      ],
+      [
+        "c",
+        "sink"
+      ]
+    ],
+    "candidate_count": 16,
+    "complete_domain": true,
+    "objectives": {
+      "regional": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "joint": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "class": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      },
+      "core": {
+        "successful_candidates": 7,
+        "lexicographic_cost": [
+          1,
+          1
+        ],
+        "all_lexicographic_optima": [
+          {
+            "deletions": [
+              [
+                "a",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "b",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          },
+          {
+            "deletions": [
+              [
+                "c",
+                "sink"
+              ]
+            ],
+            "additions": [
+              [
+                "c",
+                "a"
+              ]
+            ]
+          }
+        ],
+        "cost_histogram": [
+          {
+            "cost": [
+              1,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              2,
+              1
+            ],
+            "count": 3
+          },
+          {
+            "cost": [
+              3,
+              1
+            ],
+            "count": 1
+          }
+        ],
+        "pareto_costs": [
+          [
+            1,
+            1
+          ]
+        ],
+        "equal_edit_cost": 2
+      }
+    }
+  }
+]

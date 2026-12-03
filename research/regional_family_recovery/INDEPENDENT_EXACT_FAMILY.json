@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "method": "Independent full forbidden-face matrices, incidence kernels and binary include/exclude hitting-set solver; no production imports.",
+  "reports": [
+    {
+      "stage": 1,
+      "cost": [
+        13,
+        3
+      ],
+      "all_optima_verified": 4,
+      "minimum_hitting_candidates_verified": 18,
+      "witnesses_checked": 42,
+      "independent_cofactor_states": 285,
+      "mandatory_addition_reduction_verified": true,
+      "all_regional_truth_tables_and_maps_verified": true
+    },
+    {
+      "stage": 2,
+      "cost": [
+        16,
+        4
+      ],
+      "all_optima_verified": 38,
+      "minimum_hitting_candidates_verified": 162,
+      "witnesses_checked": 67,
+      "independent_cofactor_states": 106,
+      "mandatory_addition_reduction_verified": true,
+      "all_regional_truth_tables_and_maps_verified": true
+    }
+  ],
+  "input_sha256": "4d290e06d723fb8a8b437f3d8118ac55b84c0da22a7dabde342caec7d3d151bd",
+  "verifier_sha256": "b508f87bfb0c1f60c7d07b7a2d4db555302860b1f95496dc98d8226dab562a49",
+  "seconds": 0.6035893000662327
+}

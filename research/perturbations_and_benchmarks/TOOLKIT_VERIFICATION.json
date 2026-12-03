@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "all_three_and_four_vertex_graphs": 4160,
+  "reference_class_checks": 8,
+  "common_carrier_checks": 24704,
+  "brute_region_checks": 112,
+  "invalid_inputs_rejected": 3,
+  "C08_all_labelled_coalitions": 32768,
+  "C08_distinct_unions": 44,
+  "C08_reference_joint_truths": 1099072,
+  "C08_region_optimum_joint_losses": 197952,
+  "elapsed_seconds": 0.521566100011114,
+  "independent_method": "Explicit regular two-path boundary matrix, nullspace of all forbidden faces, independent row reduction and brute affine representatives",
+  "production_sha256": "a332e1c4b1f4ec30776efabb581816b434bb9e8dc39b04d6f550d79cc7e10428",
+  "checker_sha256": "0ff1b49245f8d913489c571627900c7c296a6106325960e5a4d63774195bbcf4"
+}

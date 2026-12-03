@@ -1,0 +1,2570 @@
+[
+  {
+    "case": "original_MA_s1",
+    "construction": "original",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 3,
+    "infeasible_fraction": 0.005859375,
+    "monte_carlo_interval": [
+      0.0019946757921860923,
+      0.017083780683944113
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 3,
+      "4": 51,
+      "5": 209,
+      "6": 246,
+      "infinite": 3
+    },
+    "deletion_distribution": {
+      "0": 509,
+      "1": 3
+    },
+    "oracle_queries": 51,
+    "seconds": 0.032912492752075195
+  },
+  {
+    "case": "original_MA_s1",
+    "construction": "original",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 512
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.02980780601501465
+  },
+  {
+    "case": "original_MA_s1",
+    "construction": "original",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "original_MA_s1",
+    "construction": "original",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "original_MA_s1",
+    "construction": "original",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "original_OA_s1",
+    "construction": "original",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 512,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": [
+      0.9925530242771171,
+      0.9999999999999999
+    ],
+    "at_least_observed_deletions": 417,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "infinite": 512
+    },
+    "deletion_distribution": {
+      "1": 13,
+      "2": 82,
+      "3": 196,
+      "4": 147,
+      "5": 61,
+      "6": 11,
+      "7": 2
+    },
+    "oracle_queries": 139897,
+    "seconds": 39.500773906707764
+  },
+  {
+    "case": "original_OA_s1",
+    "construction": "original",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 510,
+    "infeasible_fraction": 0.99609375,
+    "monte_carlo_interval": [
+      0.985870592855346,
+      0.9989281109196064
+    ],
+    "at_least_observed_deletions": 402,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 2,
+      "infinite": 510
+    },
+    "deletion_distribution": {
+      "0": 2,
+      "1": 17,
+      "2": 91,
+      "3": 181,
+      "4": 153,
+      "5": 52,
+      "6": 16
+    },
+    "oracle_queries": 131020,
+    "seconds": 44.38864040374756
+  },
+  {
+    "case": "original_OA_s1",
+    "construction": "original",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 3,
+    "unique_masks": 3,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 3,
+    "rejection_proposals": 0,
+    "infeasible": 3,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 3,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 3,
+    "rho_distribution": {
+      "infinite": 3
+    },
+    "deletion_distribution": {
+      "3": 3
+    },
+    "oracle_queries": 281,
+    "seconds": 0.07915329933166504
+  },
+  {
+    "case": "original_OA_s1",
+    "construction": "original",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 1,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 1,
+    "rho_distribution": {
+      "infinite": 1
+    },
+    "deletion_distribution": {
+      "3": 1
+    },
+    "oracle_queries": 71,
+    "seconds": 0.016384124755859375
+  },
+  {
+    "case": "original_OA_s1",
+    "construction": "original",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 1,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 1,
+    "rho_distribution": {
+      "infinite": 1
+    },
+    "deletion_distribution": {
+      "3": 1
+    },
+    "oracle_queries": 71,
+    "seconds": 0.02230381965637207
+  },
+  {
+    "case": "logmean_MA_s1",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 1,
+    "infeasible_fraction": 0.001953125,
+    "monte_carlo_interval": [
+      0.00034485776154337486,
+      0.010979278212421853
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 34,
+      "5": 187,
+      "6": 290,
+      "infinite": 1
+    },
+    "deletion_distribution": {
+      "0": 511,
+      "1": 1
+    },
+    "oracle_queries": 17,
+    "seconds": 0.03996610641479492
+  },
+  {
+    "case": "logmean_MA_s1",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 512
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0431370735168457
+  },
+  {
+    "case": "logmean_MA_s1",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 3,
+    "unique_masks": 3,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 3,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 3,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 2,
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 3
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "logmean_MA_s1",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "logmean_MA_s1",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0005033016204833984
+  },
+  {
+    "case": "logmean_OA_s1",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 462,
+    "infeasible_fraction": 0.90234375,
+    "monte_carlo_interval": [
+      0.8735560090639636,
+      0.9251390026590292
+    ],
+    "at_least_observed_deletions": 462,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "1": 1,
+      "2": 10,
+      "3": 16,
+      "4": 15,
+      "5": 7,
+      "6": 1,
+      "infinite": 462
+    },
+    "deletion_distribution": {
+      "0": 50,
+      "1": 207,
+      "2": 197,
+      "3": 55,
+      "4": 2,
+      "5": 1
+    },
+    "oracle_queries": 25770,
+    "seconds": 5.78096866607666
+  },
+  {
+    "case": "logmean_OA_s1",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 477,
+    "infeasible_fraction": 0.931640625,
+    "monte_carlo_interval": [
+      0.9064124998359672,
+      0.9504399156532629
+    ],
+    "at_least_observed_deletions": 477,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 10,
+      "5": 20,
+      "6": 5,
+      "infinite": 477
+    },
+    "deletion_distribution": {
+      "0": 35,
+      "1": 209,
+      "2": 219,
+      "3": 46,
+      "4": 3
+    },
+    "oracle_queries": 28941,
+    "seconds": 6.598145484924316
+  },
+  {
+    "case": "logmean_OA_s1",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 102544882,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 512,
+    "infeasible": 452,
+    "infeasible_fraction": 0.8828125,
+    "monte_carlo_interval": [
+      0.8520591804664085,
+      0.9078642287457593
+    ],
+    "at_least_observed_deletions": 452,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "2": 7,
+      "3": 20,
+      "4": 24,
+      "5": 8,
+      "6": 1,
+      "infinite": 452
+    },
+    "deletion_distribution": {
+      "0": 60,
+      "1": 299,
+      "2": 148,
+      "3": 5
+    },
+    "oracle_queries": 15185,
+    "seconds": 4.05549168586731
+  },
+  {
+    "case": "logmean_OA_s1",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 102544882,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 1920,
+    "infeasible": 465,
+    "infeasible_fraction": 0.908203125,
+    "monte_carlo_interval": [
+      0.8800615175449181,
+      0.9302649749313222
+    ],
+    "at_least_observed_deletions": 465,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 22,
+      "5": 25,
+      "infinite": 465
+    },
+    "deletion_distribution": {
+      "0": 47,
+      "1": 261,
+      "2": 197,
+      "3": 7
+    },
+    "oracle_queries": 18057,
+    "seconds": 5.1262078285217285
+  },
+  {
+    "case": "logmean_OA_s1",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 452,
+    "degree_fibre_size": 102544882,
+    "conditional_fibre_size": 2013,
+    "rejection_proposals": 0,
+    "infeasible": 473,
+    "infeasible_fraction": 0.923828125,
+    "monte_carlo_interval": [
+      0.8975633728664396,
+      0.9437804016184606
+    ],
+    "at_least_observed_deletions": 473,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 25,
+      "5": 14,
+      "infinite": 473
+    },
+    "deletion_distribution": {
+      "0": 39,
+      "1": 285,
+      "2": 182,
+      "3": 6
+    },
+    "oracle_queries": 16947,
+    "seconds": 12.228399276733398
+  },
+  {
+    "case": "dominant1_removed_MA_s1",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 511,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 11,
+      "5": 114,
+      "6": 387
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0323185920715332
+  },
+  {
+    "case": "dominant1_removed_MA_s1",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 511,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 512
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.026599884033203125
+  },
+  {
+    "case": "dominant1_removed_MA_s1",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant1_removed_MA_s1",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant1_removed_MA_s1",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0010035037994384766
+  },
+  {
+    "case": "dominant1_removed_OA_s1",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 251,
+    "infeasible_fraction": 0.490234375,
+    "monte_carlo_interval": [
+      0.4471673378916501,
+      0.5334468608529375
+    ],
+    "at_least_observed_deletions": 251,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "1": 1,
+      "2": 8,
+      "3": 45,
+      "4": 102,
+      "5": 71,
+      "6": 31,
+      "7": 3,
+      "infinite": 251
+    },
+    "deletion_distribution": {
+      "0": 261,
+      "1": 206,
+      "2": 44,
+      "3": 1
+    },
+    "oracle_queries": 6764,
+    "seconds": 1.3427839279174805
+  },
+  {
+    "case": "dominant1_removed_OA_s1",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 250,
+    "infeasible_fraction": 0.48828125,
+    "monte_carlo_interval": [
+      0.4452323527485954,
+      0.5315046857449096
+    ],
+    "at_least_observed_deletions": 250,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 96,
+      "5": 137,
+      "6": 29,
+      "infinite": 250
+    },
+    "deletion_distribution": {
+      "0": 262,
+      "1": 214,
+      "2": 34,
+      "3": 2
+    },
+    "oracle_queries": 6439,
+    "seconds": 1.216001033782959
+  },
+  {
+    "case": "dominant1_removed_OA_s1",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 3521025,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 512,
+    "infeasible": 327,
+    "infeasible_fraction": 0.638671875,
+    "monte_carlo_interval": [
+      0.5961710583145844,
+      0.6791073195122724
+    ],
+    "at_least_observed_deletions": 327,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "2": 2,
+      "3": 39,
+      "4": 109,
+      "5": 34,
+      "6": 1,
+      "infinite": 327
+    },
+    "deletion_distribution": {
+      "0": 185,
+      "1": 322,
+      "2": 5
+    },
+    "oracle_queries": 6225,
+    "seconds": 1.269012689590454
+  },
+  {
+    "case": "dominant1_removed_OA_s1",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 511,
+    "degree_fibre_size": 3521025,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 2562,
+    "infeasible": 325,
+    "infeasible_fraction": 0.634765625,
+    "monte_carlo_interval": [
+      0.5921988135721009,
+      0.6753252437525908
+    ],
+    "at_least_observed_deletions": 325,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 71,
+      "5": 105,
+      "6": 11,
+      "infinite": 325
+    },
+    "deletion_distribution": {
+      "0": 187,
+      "1": 324,
+      "2": 1
+    },
+    "oracle_queries": 6530,
+    "seconds": 1.5483300685882568
+  },
+  {
+    "case": "dominant1_removed_OA_s1",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 474,
+    "degree_fibre_size": 3521025,
+    "conditional_fibre_size": 3643,
+    "rejection_proposals": 0,
+    "infeasible": 310,
+    "infeasible_fraction": 0.60546875,
+    "monte_carlo_interval": [
+      0.5624989313818705,
+      0.646867722176584
+    ],
+    "at_least_observed_deletions": 310,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 13,
+      "5": 179,
+      "6": 10,
+      "infinite": 310
+    },
+    "deletion_distribution": {
+      "0": 202,
+      "1": 310
+    },
+    "oracle_queries": 6239,
+    "seconds": 3.6751205921173096
+  },
+  {
+    "case": "dominant3_removed_MA_s1",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 481,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 7,
+      "5": 84,
+      "6": 421
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.03688645362854004
+  },
+  {
+    "case": "dominant3_removed_MA_s1",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 472,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 512
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.03998827934265137
+  },
+  {
+    "case": "dominant3_removed_MA_s1",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant3_removed_MA_s1",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0011620521545410156
+  },
+  {
+    "case": "dominant3_removed_MA_s1",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "6": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant3_removed_OA_s1",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 231,
+    "infeasible_fraction": 0.451171875,
+    "monte_carlo_interval": [
+      0.40859226482341326,
+      0.4944787288995245
+    ],
+    "at_least_observed_deletions": 231,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "2": 15,
+      "3": 52,
+      "4": 89,
+      "5": 81,
+      "6": 41,
+      "7": 3,
+      "infinite": 231
+    },
+    "deletion_distribution": {
+      "0": 281,
+      "1": 215,
+      "2": 14,
+      "3": 2
+    },
+    "oracle_queries": 5046,
+    "seconds": 0.7658936977386475
+  },
+  {
+    "case": "dominant3_removed_OA_s1",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 210,
+    "infeasible_fraction": 0.41015625,
+    "monte_carlo_interval": [
+      0.3683743974071597,
+      0.4532762310430458
+    ],
+    "at_least_observed_deletions": 210,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 130,
+      "5": 147,
+      "6": 25,
+      "infinite": 210
+    },
+    "deletion_distribution": {
+      "0": 302,
+      "1": 194,
+      "2": 16
+    },
+    "oracle_queries": 4667,
+    "seconds": 0.8102405071258545
+  },
+  {
+    "case": "dominant3_removed_OA_s1",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 567480,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 512,
+    "infeasible": 356,
+    "infeasible_fraction": 0.6953125,
+    "monte_carlo_interval": [
+      0.6541115676165162,
+      0.7336044574917328
+    ],
+    "at_least_observed_deletions": 356,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "2": 1,
+      "3": 43,
+      "4": 94,
+      "5": 16,
+      "6": 2,
+      "infinite": 356
+    },
+    "deletion_distribution": {
+      "0": 156,
+      "1": 315,
+      "2": 41
+    },
+    "oracle_queries": 8214,
+    "seconds": 1.5950396060943604
+  },
+  {
+    "case": "dominant3_removed_OA_s1",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 567480,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 2247,
+    "infeasible": 420,
+    "infeasible_fraction": 0.8203125,
+    "monte_carlo_interval": [
+      0.7847100751881306,
+      0.8511442059893977
+    ],
+    "at_least_observed_deletions": 420,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 56,
+      "5": 34,
+      "6": 2,
+      "infinite": 420
+    },
+    "deletion_distribution": {
+      "0": 92,
+      "1": 373,
+      "2": 47
+    },
+    "oracle_queries": 9728,
+    "seconds": 2.0608294010162354
+  },
+  {
+    "case": "dominant3_removed_OA_s1",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "4/5",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 482,
+    "unique_masks": 482,
+    "degree_fibre_size": 567480,
+    "conditional_fibre_size": 482,
+    "rejection_proposals": 0,
+    "infeasible": 342,
+    "infeasible_fraction": 0.7095435684647303,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 342,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 56,
+      "5": 73,
+      "6": 11,
+      "infinite": 342
+    },
+    "deletion_distribution": {
+      "0": 140,
+      "1": 290,
+      "2": 52
+    },
+    "oracle_queries": 8281,
+    "seconds": 2.7576301097869873
+  },
+  {
+    "case": "original_MA_s2",
+    "construction": "original",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 2,
+    "infeasible_fraction": 0.00390625,
+    "monte_carlo_interval": [
+      0.0010718890803936704,
+      0.014129407144654047
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "2": 4,
+      "3": 26,
+      "4": 149,
+      "5": 312,
+      "6": 19,
+      "infinite": 2
+    },
+    "deletion_distribution": {
+      "0": 510,
+      "1": 2
+    },
+    "oracle_queries": 66,
+    "seconds": 0.041776418685913086
+  },
+  {
+    "case": "original_MA_s2",
+    "construction": "original",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 3,
+    "infeasible_fraction": 0.005859375,
+    "monte_carlo_interval": [
+      0.0019946757921860923,
+      0.017083780683944113
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 474,
+      "6": 35,
+      "infinite": 3
+    },
+    "deletion_distribution": {
+      "0": 509,
+      "1": 3
+    },
+    "oracle_queries": 99,
+    "seconds": 0.06354570388793945
+  },
+  {
+    "case": "original_MA_s2",
+    "construction": "original",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "original_MA_s2",
+    "construction": "original",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "original_MA_s2",
+    "construction": "original",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "original_OA_s2",
+    "construction": "original",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 510,
+    "infeasible_fraction": 0.99609375,
+    "monte_carlo_interval": [
+      0.985870592855346,
+      0.9989281109196064
+    ],
+    "at_least_observed_deletions": 402,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 1,
+    "rho_distribution": {
+      "2": 2,
+      "infinite": 510
+    },
+    "deletion_distribution": {
+      "0": 2,
+      "1": 20,
+      "2": 88,
+      "3": 174,
+      "4": 148,
+      "5": 63,
+      "6": 16,
+      "7": 1
+    },
+    "oracle_queries": 217570,
+    "seconds": 69.55006265640259
+  },
+  {
+    "case": "original_OA_s2",
+    "construction": "original",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 509,
+    "infeasible_fraction": 0.994140625,
+    "monte_carlo_interval": [
+      0.9829162193160559,
+      0.998005324207814
+    ],
+    "at_least_observed_deletions": 412,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 2,
+      "4": 1,
+      "infinite": 509
+    },
+    "deletion_distribution": {
+      "0": 3,
+      "1": 17,
+      "2": 80,
+      "3": 161,
+      "4": 168,
+      "5": 71,
+      "6": 12
+    },
+    "oracle_queries": 233314,
+    "seconds": 74.49224352836609
+  },
+  {
+    "case": "original_OA_s2",
+    "construction": "original",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 3,
+    "unique_masks": 3,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 3,
+    "rejection_proposals": 0,
+    "infeasible": 3,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 3,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 3,
+    "rho_distribution": {
+      "infinite": 3
+    },
+    "deletion_distribution": {
+      "3": 3
+    },
+    "oracle_queries": 457,
+    "seconds": 0.0858297348022461
+  },
+  {
+    "case": "original_OA_s2",
+    "construction": "original",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 1,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 1,
+    "rho_distribution": {
+      "infinite": 1
+    },
+    "deletion_distribution": {
+      "3": 1
+    },
+    "oracle_queries": 119,
+    "seconds": 0.02335643768310547
+  },
+  {
+    "case": "original_OA_s2",
+    "construction": "original",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 3,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 1,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 1,
+    "rho_distribution": {
+      "infinite": 1
+    },
+    "deletion_distribution": {
+      "3": 1
+    },
+    "oracle_queries": 119,
+    "seconds": 0.027454853057861328
+  },
+  {
+    "case": "logmean_MA_s2",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 3,
+    "infeasible_fraction": 0.005859375,
+    "monte_carlo_interval": [
+      0.0019946757921860923,
+      0.017083780683944113
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 37,
+      "4": 161,
+      "5": 295,
+      "6": 16,
+      "infinite": 3
+    },
+    "deletion_distribution": {
+      "0": 509,
+      "1": 3
+    },
+    "oracle_queries": 100,
+    "seconds": 0.046567678451538086
+  },
+  {
+    "case": "logmean_MA_s2",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 459,
+      "6": 53
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.05633258819580078
+  },
+  {
+    "case": "logmean_MA_s2",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 34,
+    "unique_masks": 34,
+    "degree_fibre_size": 34,
+    "conditional_fibre_size": 34,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 34,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 6,
+      "5": 28
+    },
+    "deletion_distribution": {
+      "0": 34
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0030357837677001953
+  },
+  {
+    "case": "logmean_MA_s2",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 5,
+    "unique_masks": 5,
+    "degree_fibre_size": 34,
+    "conditional_fibre_size": 5,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 5,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 5
+    },
+    "deletion_distribution": {
+      "0": 5
+    },
+    "oracle_queries": 0,
+    "seconds": 0.001024484634399414
+  },
+  {
+    "case": "logmean_MA_s2",
+    "construction": "logmean",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 2,
+    "unique_masks": 2,
+    "degree_fibre_size": 34,
+    "conditional_fibre_size": 2,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 2,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 2
+    },
+    "deletion_distribution": {
+      "0": 2
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "logmean_OA_s2",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 504,
+    "infeasible_fraction": 0.984375,
+    "monte_carlo_interval": [
+      0.9694739672468663,
+      0.9920617750215911
+    ],
+    "at_least_observed_deletions": 413,
+    "observed_deletions": 2,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "1": 1,
+      "2": 4,
+      "3": 2,
+      "4": 1,
+      "infinite": 504
+    },
+    "deletion_distribution": {
+      "0": 8,
+      "1": 91,
+      "2": 185,
+      "3": 156,
+      "4": 54,
+      "5": 17,
+      "6": 1
+    },
+    "oracle_queries": 107428,
+    "seconds": 27.691874265670776
+  },
+  {
+    "case": "logmean_OA_s2",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 501,
+    "infeasible_fraction": 0.978515625,
+    "monte_carlo_interval": [
+      0.9619423364720409,
+      0.9879619250431689
+    ],
+    "at_least_observed_deletions": 425,
+    "observed_deletions": 2,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 4,
+      "4": 5,
+      "5": 2,
+      "infinite": 501
+    },
+    "deletion_distribution": {
+      "0": 11,
+      "1": 76,
+      "2": 201,
+      "3": 177,
+      "4": 45,
+      "5": 2
+    },
+    "oracle_queries": 110579,
+    "seconds": 29.827774047851562
+  },
+  {
+    "case": "logmean_OA_s2",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 9442668,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 512,
+    "infeasible": 510,
+    "infeasible_fraction": 0.99609375,
+    "monte_carlo_interval": [
+      0.985870592855346,
+      0.9989281109196064
+    ],
+    "at_least_observed_deletions": 404,
+    "observed_deletions": 2,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 1,
+      "4": 1,
+      "infinite": 510
+    },
+    "deletion_distribution": {
+      "0": 2,
+      "1": 106,
+      "2": 282,
+      "3": 119,
+      "4": 3
+    },
+    "oracle_queries": 69173,
+    "seconds": 19.712478637695312
+  },
+  {
+    "case": "logmean_OA_s2",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 9442668,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 2035,
+    "infeasible": 511,
+    "infeasible_fraction": 0.998046875,
+    "monte_carlo_interval": [
+      0.9890207217875779,
+      0.9996551422384565
+    ],
+    "at_least_observed_deletions": 418,
+    "observed_deletions": 2,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 1,
+      "infinite": 511
+    },
+    "deletion_distribution": {
+      "0": 1,
+      "1": 93,
+      "2": 267,
+      "3": 145,
+      "4": 6
+    },
+    "oracle_queries": 78822,
+    "seconds": 23.993929862976074
+  },
+  {
+    "case": "logmean_OA_s2",
+    "construction": "logmean",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 497,
+    "degree_fibre_size": 9442668,
+    "conditional_fibre_size": 9652,
+    "rejection_proposals": 0,
+    "infeasible": 512,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": [
+      0.9925530242771171,
+      0.9999999999999999
+    ],
+    "at_least_observed_deletions": 459,
+    "observed_deletions": 2,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "infinite": 512
+    },
+    "deletion_distribution": {
+      "1": 53,
+      "2": 351,
+      "3": 105,
+      "4": 3
+    },
+    "oracle_queries": 77890,
+    "seconds": 50.28912687301636
+  },
+  {
+    "case": "dominant1_removed_MA_s2",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 9,
+      "4": 119,
+      "5": 376,
+      "6": 8
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.04682302474975586
+  },
+  {
+    "case": "dominant1_removed_MA_s2",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 192,
+      "5": 318,
+      "6": 2
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.043254852294921875
+  },
+  {
+    "case": "dominant1_removed_MA_s2",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 2,
+    "unique_masks": 2,
+    "degree_fibre_size": 2,
+    "conditional_fibre_size": 2,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 2,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 2
+    },
+    "deletion_distribution": {
+      "0": 2
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant1_removed_MA_s2",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 2,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant1_removed_MA_s2",
+    "construction": "dominant1_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 2,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant1_removed_OA_s2",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 511,
+    "infeasible_fraction": 0.998046875,
+    "monte_carlo_interval": [
+      0.9890207217875779,
+      0.9996551422384565
+    ],
+    "at_least_observed_deletions": 366,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "2": 1,
+      "infinite": 511
+    },
+    "deletion_distribution": {
+      "0": 1,
+      "1": 31,
+      "2": 114,
+      "3": 170,
+      "4": 135,
+      "5": 48,
+      "6": 13
+    },
+    "oracle_queries": 187789,
+    "seconds": 56.26725649833679
+  },
+  {
+    "case": "dominant1_removed_OA_s2",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 508,
+    "infeasible_fraction": 0.9921875,
+    "monte_carlo_interval": [
+      0.9800865852024431,
+      0.9969577980703442
+    ],
+    "at_least_observed_deletions": 364,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 2,
+      "4": 2,
+      "infinite": 508
+    },
+    "deletion_distribution": {
+      "0": 4,
+      "1": 21,
+      "2": 123,
+      "3": 174,
+      "4": 141,
+      "5": 39,
+      "6": 10
+    },
+    "oracle_queries": 195320,
+    "seconds": 59.800042390823364
+  },
+  {
+    "case": "dominant1_removed_OA_s2",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 508,
+    "degree_fibre_size": 33120,
+    "conditional_fibre_size": 33120,
+    "rejection_proposals": 0,
+    "infeasible": 512,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": [
+      0.9925530242771171,
+      0.9999999999999999
+    ],
+    "at_least_observed_deletions": 408,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 512,
+    "rho_distribution": {
+      "infinite": 512
+    },
+    "deletion_distribution": {
+      "2": 104,
+      "3": 397,
+      "4": 11
+    },
+    "oracle_queries": 91089,
+    "seconds": 25.899123430252075
+  },
+  {
+    "case": "dominant1_removed_OA_s2",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 507,
+    "degree_fibre_size": 33120,
+    "conditional_fibre_size": 12811,
+    "rejection_proposals": 0,
+    "infeasible": 512,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": [
+      0.9925530242771171,
+      0.9999999999999999
+    ],
+    "at_least_observed_deletions": 409,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 512,
+    "rho_distribution": {
+      "infinite": 512
+    },
+    "deletion_distribution": {
+      "2": 103,
+      "3": 402,
+      "4": 7
+    },
+    "oracle_queries": 97860,
+    "seconds": 27.399417638778687
+  },
+  {
+    "case": "dominant1_removed_OA_s2",
+    "construction": "dominant1_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 468,
+    "degree_fibre_size": 33120,
+    "conditional_fibre_size": 2290,
+    "rejection_proposals": 0,
+    "infeasible": 512,
+    "infeasible_fraction": 1.0,
+    "monte_carlo_interval": [
+      0.9925530242771171,
+      0.9999999999999999
+    ],
+    "at_least_observed_deletions": 382,
+    "observed_deletions": 3,
+    "universal_sink_graphs": 512,
+    "rho_distribution": {
+      "infinite": 512
+    },
+    "deletion_distribution": {
+      "2": 130,
+      "3": 363,
+      "4": 19
+    },
+    "oracle_queries": 91686,
+    "seconds": 26.205889463424683
+  },
+  {
+    "case": "dominant3_removed_MA_s2",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 9,
+      "4": 106,
+      "5": 393,
+      "6": 4
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.03754448890686035
+  },
+  {
+    "case": "dominant3_removed_MA_s2",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 511,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": [
+      0,
+      0.007446975722882739
+    ],
+    "at_least_observed_deletions": 512,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 497,
+      "6": 15
+    },
+    "deletion_distribution": {
+      "0": 512
+    },
+    "oracle_queries": 0,
+    "seconds": 0.03932785987854004
+  },
+  {
+    "case": "dominant3_removed_MA_s2",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant3_removed_MA_s2",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant3_removed_MA_s2",
+    "construction": "dominant3_removed",
+    "age": "MA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "exact enumeration",
+    "n": 1,
+    "unique_masks": 1,
+    "degree_fibre_size": 1,
+    "conditional_fibre_size": 1,
+    "rejection_proposals": 0,
+    "infeasible": 0,
+    "infeasible_fraction": 0.0,
+    "monte_carlo_interval": null,
+    "at_least_observed_deletions": 1,
+    "observed_deletions": 0,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "5": 1
+    },
+    "deletion_distribution": {
+      "0": 1
+    },
+    "oracle_queries": 0,
+    "seconds": 0.0
+  },
+  {
+    "case": "dominant3_removed_OA_s2",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 490,
+    "infeasible_fraction": 0.95703125,
+    "monte_carlo_interval": [
+      0.9358001975831783,
+      0.9714553011701242
+    ],
+    "at_least_observed_deletions": 490,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "1": 2,
+      "2": 9,
+      "3": 5,
+      "4": 4,
+      "5": 2,
+      "infinite": 490
+    },
+    "deletion_distribution": {
+      "0": 22,
+      "1": 140,
+      "2": 213,
+      "3": 105,
+      "4": 27,
+      "5": 4,
+      "6": 1
+    },
+    "oracle_queries": 72319,
+    "seconds": 17.24903178215027
+  },
+  {
+    "case": "dominant3_removed_OA_s2",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "edges_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": null,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 0,
+    "infeasible": 484,
+    "infeasible_fraction": 0.9453125,
+    "monte_carlo_interval": [
+      0.9220969712394934,
+      0.9618955660073142
+    ],
+    "at_least_observed_deletions": 484,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 4,
+      "4": 9,
+      "5": 11,
+      "6": 4,
+      "infinite": 484
+    },
+    "deletion_distribution": {
+      "0": 28,
+      "1": 133,
+      "2": 219,
+      "3": 117,
+      "4": 13,
+      "5": 1,
+      "6": 1
+    },
+    "oracle_queries": 75249,
+    "seconds": 19.98720097541809
+  },
+  {
+    "case": "dominant3_removed_OA_s2",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 55160228,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 512,
+    "infeasible": 504,
+    "infeasible_fraction": 0.984375,
+    "monte_carlo_interval": [
+      0.9694739672468663,
+      0.9920617750215911
+    ],
+    "at_least_observed_deletions": 504,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "3": 7,
+      "4": 1,
+      "infinite": 504
+    },
+    "deletion_distribution": {
+      "0": 8,
+      "1": 117,
+      "2": 224,
+      "3": 38,
+      "4": 75,
+      "5": 42,
+      "6": 8
+    },
+    "oracle_queries": 92936,
+    "seconds": 22.315584897994995
+  },
+  {
+    "case": "dominant3_removed_OA_s2",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 512,
+    "degree_fibre_size": 55160228,
+    "conditional_fibre_size": null,
+    "rejection_proposals": 17006,
+    "infeasible": 505,
+    "infeasible_fraction": 0.986328125,
+    "monte_carlo_interval": [
+      0.9720509995117902,
+      0.9933619030077497
+    ],
+    "at_least_observed_deletions": 505,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 5,
+      "6": 2,
+      "infinite": 505
+    },
+    "deletion_distribution": {
+      "0": 7,
+      "1": 116,
+      "2": 366,
+      "3": 8,
+      "4": 6,
+      "5": 9
+    },
+    "oracle_queries": 69149,
+    "seconds": 19.70323634147644
+  },
+  {
+    "case": "dominant3_removed_OA_s2",
+    "construction": "dominant3_removed",
+    "age": "OA",
+    "t": "13/15",
+    "layer": "degrees_overlap_reciprocity",
+    "mode": "iid uniform draws with replacement",
+    "n": 512,
+    "unique_masks": 478,
+    "degree_fibre_size": 55160228,
+    "conditional_fibre_size": 4169,
+    "rejection_proposals": 0,
+    "infeasible": 491,
+    "infeasible_fraction": 0.958984375,
+    "monte_carlo_interval": [
+      0.9381136079604665,
+      0.9730190510439184
+    ],
+    "at_least_observed_deletions": 491,
+    "observed_deletions": 1,
+    "universal_sink_graphs": 0,
+    "rho_distribution": {
+      "4": 21,
+      "infinite": 491
+    },
+    "deletion_distribution": {
+      "0": 21,
+      "1": 236,
+      "2": 230,
+      "3": 17,
+      "4": 8
+    },
+    "oracle_queries": 52382,
+    "seconds": 18.5456600189209
+  }
+]

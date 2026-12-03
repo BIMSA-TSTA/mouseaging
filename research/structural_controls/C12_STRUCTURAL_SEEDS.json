@@ -1,0 +1,114 @@
+{
+  "original_MA_s1": {
+    "edges": "70dbfeb2982d2ac9",
+    "edges_overlap": "6a78ca6429341e08",
+    "degrees": "147bfbaf858347e0",
+    "degrees_overlap": "38a50f5bdaad722d",
+    "degrees_overlap_reciprocity": "bbc5222a82620533"
+  },
+  "original_OA_s1": {
+    "edges": "49cf97478e3d8914",
+    "edges_overlap": "78fd0d60cb57ed1f",
+    "degrees": "a4747cb5ac886d00",
+    "degrees_overlap": "66bc5f7760f53693",
+    "degrees_overlap_reciprocity": "64a50c9c71fe3339"
+  },
+  "logmean_MA_s1": {
+    "edges": "9fc0238c2ebebd61",
+    "edges_overlap": "ddcbc61f92a87236",
+    "degrees": "b5a9dafb7a6ecf34",
+    "degrees_overlap": "3f9def7a38a22f7a",
+    "degrees_overlap_reciprocity": "294c7f932e258dac"
+  },
+  "logmean_OA_s1": {
+    "edges": "ad9a9bb969b8efce",
+    "edges_overlap": "bf0f07d88c5a4f8d",
+    "degrees": "5cd2a606310db119",
+    "degrees_overlap": "b4f31a8d69366b21",
+    "degrees_overlap_reciprocity": "42e43518b3e81476"
+  },
+  "dominant1_removed_MA_s1": {
+    "edges": "b35c7c319adf2889",
+    "edges_overlap": "fc3d1b4413a964e9",
+    "degrees": "1cbd78adef8a33f0",
+    "degrees_overlap": "e897fb2c915aaa06",
+    "degrees_overlap_reciprocity": "0e6885d47bacc7f1"
+  },
+  "dominant1_removed_OA_s1": {
+    "edges": "6906dfb2c077615d",
+    "edges_overlap": "de948a2bbd078324",
+    "degrees": "9f9e6691f2dbda51",
+    "degrees_overlap": "1cdb14be390e9aa1",
+    "degrees_overlap_reciprocity": "0b4712800d3eb3fc"
+  },
+  "dominant3_removed_MA_s1": {
+    "edges": "d672b6564e6bf7b9",
+    "edges_overlap": "312ce2888e8e2ed3",
+    "degrees": "4b63ceee1fe48a43",
+    "degrees_overlap": "5074f4092e7c9e37",
+    "degrees_overlap_reciprocity": "b31a6fc3ff964550"
+  },
+  "dominant3_removed_OA_s1": {
+    "edges": "906f5ab94d9994a9",
+    "edges_overlap": "dc121805f083f54b",
+    "degrees": "f6d65179cd06ffcc",
+    "degrees_overlap": "b2be8ff6e6c4e325",
+    "degrees_overlap_reciprocity": "9d98da026e3abe41"
+  },
+  "original_MA_s2": {
+    "edges": "c5ec8058126cde6e",
+    "edges_overlap": "0491622477a09885",
+    "degrees": "9c87ded0b1f625f1",
+    "degrees_overlap": "93df6a2a4c93abda",
+    "degrees_overlap_reciprocity": "5f9b09493ad1c2d1"
+  },
+  "original_OA_s2": {
+    "edges": "d98027f87bb0457a",
+    "edges_overlap": "d27b9e158aa9c765",
+    "degrees": "a974136f719f28e5",
+    "degrees_overlap": "4d17e2aa54d1c139",
+    "degrees_overlap_reciprocity": "3d57f19d4616e98d"
+  },
+  "logmean_MA_s2": {
+    "edges": "5f5857873ffd078c",
+    "edges_overlap": "b73a96f9a7c35b8c",
+    "degrees": "353b4107ec221a91",
+    "degrees_overlap": "9307c84b1e8ee480",
+    "degrees_overlap_reciprocity": "bcfe51ef5d1b8e27"
+  },
+  "logmean_OA_s2": {
+    "edges": "1236000941c10697",
+    "edges_overlap": "8e34153f707bfa0b",
+    "degrees": "f69346abd91b3c24",
+    "degrees_overlap": "02d982f76f15844f",
+    "degrees_overlap_reciprocity": "e78e24395f8be002"
+  },
+  "dominant1_removed_MA_s2": {
+    "edges": "d49c09ea78270ec8",
+    "edges_overlap": "33aa7c4b2c79e142",
+    "degrees": "1b1d4c9a7c904204",
+    "degrees_overlap": "22bc66c583d10ffc",
+    "degrees_overlap_reciprocity": "776f7fc43aa7f63b"
+  },
+  "dominant1_removed_OA_s2": {
+    "edges": "79eb08504ba13b1e",
+    "edges_overlap": "a83a875506520ca0",
+    "degrees": "08da6aa99487bd66",
+    "degrees_overlap": "2fab162aca95d4d1",
+    "degrees_overlap_reciprocity": "7808383f7ed9298c"
+  },
+  "dominant3_removed_MA_s2": {
+    "edges": "2ec3196f09af6cfe",
+    "edges_overlap": "02bc868103fa43c1",
+    "degrees": "1814664463dab8d4",
+    "degrees_overlap": "570fd968bf40d2b2",
+    "degrees_overlap_reciprocity": "81bde0c2e6a5e840"
+  },
+  "dominant3_removed_OA_s2": {
+    "edges": "96926728a82e2128",
+    "edges_overlap": "81cd6658e46303ae",
+    "degrees": "746ad4f79ef214e2",
+    "degrees_overlap": "a0ea4c3c853c0632",
+    "degrees_overlap_reciprocity": "e16f0548f97abfa8"
+  }
+}

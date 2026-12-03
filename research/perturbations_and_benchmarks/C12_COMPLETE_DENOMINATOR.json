@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "stage_age_denominators": [
+    {
+      "stage": 1,
+      "age": "MA",
+      "all_reference_background_pairs": 225,
+      "reference_unidentified": 210,
+      "finite_reconstruction": 15,
+      "background_obstruction": 0
+    },
+    {
+      "stage": 1,
+      "age": "OA",
+      "all_reference_background_pairs": 225,
+      "reference_unidentified": 210,
+      "finite_reconstruction": 0,
+      "background_obstruction": 15
+    },
+    {
+      "stage": 2,
+      "age": "MA",
+      "all_reference_background_pairs": 225,
+      "reference_unidentified": 210,
+      "finite_reconstruction": 14,
+      "background_obstruction": 1
+    },
+    {
+      "stage": 2,
+      "age": "OA",
+      "all_reference_background_pairs": 225,
+      "reference_unidentified": 210,
+      "finite_reconstruction": 0,
+      "background_obstruction": 15
+    }
+  ],
+  "full_cross_age_combinations": {
+    "reference_unidentified": 6300,
+    "middle_finite_late_obstructed": 435,
+    "other_identified_outcome": 15
+  },
+  "cross_age_combinations_total": 6750,
+  "conditional_background_success": {
+    "MA": "29/30",
+    "OA": "0/30"
+  },
+  "all_pairs_by_age": {
+    "MA": {
+      "finite": 29,
+      "obstructed": 1,
+      "reference_unidentified": 420,
+      "denominator": 450
+    },
+    "OA": {
+      "finite": 0,
+      "obstructed": 30,
+      "reference_unidentified": 420,
+      "denominator": 450
+    }
+  },
+  "interpretation": "Unidentified references are recorded separately, not coded as failed background reconstruction. Cartesian combinations are a sensitivity census, not independent experimental trials.",
+  "inputs": {
+    "research/c12_reference_registration/C12_EA_REFERENCE_STATES.json": "589bf38cbcb6ed3b88deec72e2f3e534e2134669f91b27a0b06118401c244c85",
+    "research/c12_reference_registration/C12_REGISTERED_TARGET_RECONSTRUCTION.json": "f2104a63ef305618be58c451a0834142b9fc4d7c0b1dcc3ddabd36d02c833073"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "passed",
+  "branch_targets": 64,
+  "branch_candidate_evaluations": 729,
+  "branch_targets_class_survives_but_core_changes": 27,
+  "branch_targets_core_preserved_but_region_changes": 9,
+  "receiver_targets": 24,
+  "receiver_full_noise_requires_deletion": 3,
+  "objective_cost_pareto_points": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "resources": [
+    {
+      "input": "branches_interpret.json",
+      "nodes": 6,
+      "operation": "interpret",
+      "elapsed_seconds": 0.003381200018338859,
+      "tracemalloc_peak_bytes": 138343,
+      "memory_scope": "Python allocations, not total process RSS",
+      "boundary_rank": 2,
+      "representatives": 4,
+      "sources": 3,
+      "coalitions": 8
+    },
+    {
+      "input": "branches_recover.json",
+      "nodes": 6,
+      "operation": "recover",
+      "elapsed_seconds": 0.0034590999712236226,
+      "tracemalloc_peak_bytes": 139413,
+      "memory_scope": "Python allocations, not total process RSS",
+      "edit_candidates": 4
+    },
+    {
+      "input": "c08_joint_refinement.json",
+      "nodes": 10,
+      "operation": "recover",
+      "elapsed_seconds": 26.077585499966517,
+      "tracemalloc_peak_bytes": 3417405,
+      "memory_scope": "Python allocations, not total process RSS",
+      "edit_candidates": 128
+    },
+    {
+      "input": "receiver_recover.json",
+      "nodes": 4,
+      "operation": "recover",
+      "elapsed_seconds": 0.001958099950570613,
+      "tracemalloc_peak_bytes": 136497,
+      "memory_scope": "Python allocations, not total process RSS",
+      "edit_candidates": 16
+    },
+    {
+      "input": "scale_10.json",
+      "nodes": 10,
+      "operation": "interpret",
+      "elapsed_seconds": 0.9191201999783516,
+      "tracemalloc_peak_bytes": 389389,
+      "memory_scope": "Python allocations, not total process RSS",
+      "boundary_rank": 6,
+      "representatives": 64,
+      "sources": 7,
+      "coalitions": 128
+    },
+    {
+      "input": "scale_12.json",
+      "nodes": 12,
+      "operation": "interpret",
+      "elapsed_seconds": 5.456580999947619,
+      "tracemalloc_peak_bytes": 734505,
+      "memory_scope": "Python allocations, not total process RSS",
+      "boundary_rank": 8,
+      "representatives": 256,
+      "sources": 7,
+      "coalitions": 128
+    },
+    {
+      "input": "scale_4.json",
+      "nodes": 4,
+      "operation": "interpret",
+      "elapsed_seconds": 0.000963800004683435,
+      "tracemalloc_peak_bytes": 136092,
+      "memory_scope": "Python allocations, not total process RSS",
+      "boundary_rank": 0,
+      "representatives": 1,
+      "sources": 1,
+      "coalitions": 2
+    },
+    {
+      "input": "scale_6.json",
+      "nodes": 6,
+      "operation": "interpret",
+      "elapsed_seconds": 0.003372900013346225,
+      "tracemalloc_peak_bytes": 138222,
+      "memory_scope": "Python allocations, not total process RSS",
+      "boundary_rank": 2,
+      "representatives": 4,
+      "sources": 3,
+      "coalitions": 8
+    },
+    {
+      "input": "scale_8.json",
+      "nodes": 8,
+      "operation": "interpret",
+      "elapsed_seconds": 0.045401599956676364,
+      "tracemalloc_peak_bytes": 140352,
+      "memory_scope": "Python allocations, not total process RSS",
+      "boundary_rank": 4,
+      "representatives": 16,
+      "sources": 5,
+      "coalitions": 32
+    }
+  ],
+  "scope": "Known-answer graph perturbations, not biological sampling or estimator error validation",
+  "production_sha256": "a332e1c4b1f4ec30776efabb581816b434bb9e8dc39b04d6f550d79cc7e10428"
+}
