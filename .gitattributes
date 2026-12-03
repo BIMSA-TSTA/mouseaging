@@ -1,0 +1,2 @@
+# Preserve distributed input bytes, including line endings used by the checksums.
+* -text

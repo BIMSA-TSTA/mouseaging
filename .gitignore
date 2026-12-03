@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+.venv/
+.DS_Store
+/annotations/
+replay/
+computational/results/allocation_replay/
